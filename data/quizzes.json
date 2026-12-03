@@ -21,7 +21,9 @@
    "count": 20,
    "accent": "#55703F",
    "bg": "#F6F0E1",
-   "line": "#E2B65A"
+   "line": "#E2B65A",
+   "loading": "art/forest/loading.webp",
+   "error": "art/forest/error.webp"
   },
   {
    "id": "galaxy",
