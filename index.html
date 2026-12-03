@@ -171,6 +171,34 @@ h3 small.series{font-size:.7em;margin-bottom:0}
   .card,.card:hover{transition:none;transform:none}
 }
 @media (min-width:600px){.body{padding:28px 34px 30px}}
+/* ---- 插畫版（題本有 img 設定時使用）---- */
+.art.pic{aspect-ratio:3/2;object-fit:cover;width:100%;height:auto}
+.card .cv img{width:100%;height:100%;object-fit:cover;display:block}
+.route.map{display:block;margin:4px 2px 14px}
+.route .trail{position:relative;width:100%;aspect-ratio:5/1;border-radius:12px;overflow:hidden;background-color:var(--art-bg);background-size:cover;background-position:50% 50%;box-shadow:0 1px 0 var(--choice-line)}
+.route .fog{position:absolute;top:0;bottom:0;right:0;background:rgba(246,240,225,.62);transition:left .6s cubic-bezier(.2,.7,.2,1)}
+.route .walker{position:absolute;bottom:10%;width:12%;max-width:62px;height:auto;transform:translateX(-50%);transition:left .6s cubic-bezier(.2,.7,.2,1);filter:drop-shadow(0 2px 2px rgba(60,40,20,.25))}
+.route .lbl2{display:block;text-align:right;margin-top:6px;font-family:var(--hand);font-size:15px;color:var(--ink-soft)}
+.lake{position:relative;background:var(--art-bg);overflow:hidden}
+.lake>img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.lake .spot{position:absolute;left:58.5%;top:56%;width:27%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;overflow:hidden;box-shadow:0 0 0 3px #F3EEE2,0 0 0 6px rgba(226,182,90,.75),0 10px 24px -8px rgba(0,0,0,.45);animation:emerge 1.8s .6s cubic-bezier(.2,.7,.2,1) both}
+.lake .spot img{width:100%;height:100%;object-fit:cover;object-position:50% 60%;transform:scale(1.32)}
+.lake .ring{position:absolute;left:58.5%;top:67.5%;width:40%;aspect-ratio:3.3/1;border:2px solid rgba(243,238,226,.85);border-radius:50%;transform:translate(-50%,-50%) scale(.3);opacity:0;animation:ring 2.4s .2s ease-out both}
+.lake .ring.r2{animation-delay:.9s}
+@keyframes emerge{from{opacity:0;transform:translate(-50%,-25%) scale(.55)}to{opacity:1;transform:translate(-50%,-50%) scale(1)}}
+@keyframes ring{0%{opacity:.9;transform:translate(-50%,-50%) scale(.3)}100%{opacity:0;transform:translate(-50%,-50%) scale(1.5)}}
+.persona-art{margin:10px auto 18px;max-width:340px;border-radius:14px;overflow:hidden;background:#F3EEE2;box-shadow:0 12px 28px -18px rgba(0,0,0,.6)}
+.persona-art img{display:block;width:100%;height:auto;aspect-ratio:1}
+.wait{display:flex;flex-direction:column;align-items:center;gap:6px}
+.wait img,.err img{width:150px;height:auto;display:block;margin:0 auto 8px}
+.wait img{animation:bob 1s ease-in-out infinite alternate}
+@keyframes bob{to{transform:translateY(-6px)}}
+@media (prefers-reduced-motion: reduce){
+  .lake .spot,.wait img{animation:none}
+  .lake .ring{display:none}
+  .route .walker,.route .fog{transition:none}
+}
+@media (min-width:600px){.route .trail{aspect-ratio:6/1}}
 </style>
 <style id="quiz-theme"></style>
 </head>
@@ -193,6 +221,11 @@ if(EMBED)document.documentElement.classList.add("embedded");
 const $=s=>document.querySelector(s);
 const book=$("#book"),route=$("#route"),topbar=$("#topbar"),wrap=$("#wrap");
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+/* 題本對照：要先試新版題本時，可在這裡把 id 對到另一個檔名，例如 {forest:"forest_v2"}；平常留空 */
+const QMAP={};
+const IMG=(q,f)=>q&&q.img&&f?(q.img.base||"")+f:"";
+const pic=(q,f,alt,cls)=>`<img class="${cls===undefined?"art pic":cls}" src="${esc(IMG(q,f))}" alt="${esc(alt||"")}" decoding="async">`;
+const catOf=id=>(CATALOG||[]).find(x=>x.id===id)||{};
 const safeUrl=u=>/^https:\/\//i.test(u||"")?u:"";
 const store={
   get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},
@@ -247,7 +280,7 @@ function mount(html){
 }
 function loadQuiz(id){
   if(cache[id])return Promise.resolve(cache[id]);
-  return getJSON("quizzes/"+encodeURIComponent(id)+".json").then(q=>{
+  return getJSON("quizzes/"+encodeURIComponent(QMAP[id]||id)+".json").then(q=>{
     // 題本自帶的 SVG 濾鏡（手繪、暈染等），只放一次
     if(q.defs&&!document.getElementById("defs-"+q.id)){const d=document.createElement("div");d.id="defs-"+q.id;d.setAttribute("aria-hidden","true");d.style.cssText="position:absolute;width:0;height:0;overflow:hidden";d.innerHTML=q.defs;document.body.appendChild(d)}
     return (cache[id]=q);
@@ -285,7 +318,7 @@ function renderHub(){
     <p class="fine center">${esc(SITE.disclaimer)}</p>`;
   toTop();requestAnimationFrame(reportHeight);
   // 載入封面
-  live.forEach(q=>loadQuiz(q.id).then(d=>{const el=document.getElementById("cv-"+q.id);if(el)el.innerHTML=d.cover.replace("<svg",'<svg preserveAspectRatio="xMidYMid slice"');reportHeight()}).catch(()=>{}));
+  live.forEach(q=>loadQuiz(q.id).then(d=>{const el=document.getElementById("cv-"+q.id);if(el)el.innerHTML=d.img&&d.img.cover?pic(d,d.img.cover,"",""):d.cover.replace("<svg",'<svg preserveAspectRatio="xMidYMid slice"');reportHeight()}).catch(()=>{}));
 }
 function pickRandom(exclude){
   const live=CATALOG.filter(q=>q.status==="live"&&q.id!==exclude);
@@ -301,7 +334,8 @@ let st;
 const keyOf=()=>"kq:"+QUIZ.id;
 const save=()=>store.set(keyOf(),st);
 function openQuiz(id){
-  book.innerHTML=`<p class="err">翻開故事中…</p>`;
+  const cat=catOf(id);
+  book.innerHTML=cat.loading?`<div class="err wait"><img src="${esc(cat.loading)}" alt="">翻開故事中…</div>`:`<p class="err">翻開故事中…</p>`;
   loadQuiz(id).then(q=>{
     QUIZ=q;wrap.classList.remove("wide");applyTheme(q.theme,q.css);setRoute(q.id);
     document.title=`${q.series?q.series+"：":""}${q.title}｜${SITE.storeName}${SITE.hubTitle}`;
@@ -312,12 +346,24 @@ function openQuiz(id){
     if(st.p>n)st.p=-2;
     if(st.p===n&&st.a.some(x=>!x))st.p=-2;
     dir=1;render();
-  }).catch(e=>{book.innerHTML=`<p class="err">這個故事暫時打不開，請稍後再試。<br><button class="btn ghost sm" onclick="renderHub()">回測驗館</button></p>`;console.error(e)});
+  }).catch(e=>{book.innerHTML=`<p class="err">${cat.error?`<img src="${esc(cat.error)}" alt="">`:""}這個故事暫時打不開，請稍後再試。<br><button class="btn ghost sm" onclick="renderHub()">回測驗館</button></p>`;console.error(e)});
 }
 function go(p,d=1){dir=d;st.p=p;save();render()}
 function drawRoute(){
   const n=QUIZ.questions.length;
-  if(st.p<0||st.p>=n){route.innerHTML="";return}
+  if(st.p<0||st.p>=n){route.innerHTML="";route.classList.remove("map");return}
+  if(QUIZ.img&&QUIZ.img.map){
+    // 森林小徑地圖：小刺蝟沿著地圖走，還沒走到的路蓋一層霧
+    const pct=4+st.p*(92/(n-1));
+    route.classList.add("map");
+    if(!route.querySelector(".trail"))route.innerHTML=`<div class="trail" style="background-image:url('${IMG(QUIZ,QUIZ.img.map)}')"><div class="fog"></div><img class="walker" src="${esc(IMG(QUIZ,QUIZ.img.walker))}" alt=""></div><span class="lbl2"></span>`;
+    route.querySelector(".fog").style.left=(pct+3)+"%";
+    route.querySelector(".walker").style.left=pct+"%";
+    route.querySelector(".trail").style.backgroundPosition=`${Math.round(st.p/(n-1)*100)}% 50%`;
+    route.querySelector(".lbl2").textContent=`第 ${st.p+1} 個抉擇，共 ${n} 個`;
+    return;
+  }
+  route.classList.remove("map");
   const w=300,pts=QUIZ.questions.map((_,i)=>[6+i*(w-12)/(n-1),11+Math.sin(i*0.9)*5]);
   const d="M"+pts.map(p=>p.map(v=>v.toFixed(1)).join(" ")).join(" L");
   route.innerHTML=`<svg viewBox="0 0 ${w} 22" preserveAspectRatio="none"><path class="path" d="${d}"/>${pts.map((p,i)=>`<circle class="dot ${i===st.p?"now":st.a[i]?"done":""}" cx="${p[0]}" cy="${p[1]}" r="${i===st.p?4.5:3.2}"/>`).join("")}</svg><span class="lbl">第 ${st.p+1} 個抉擇，共 ${n} 個</span>`;
@@ -328,7 +374,7 @@ function render(){
   drawRoute();
   if(st.p===-2){
     const started=st.a.some(Boolean);
-    return mount(`${q.cover}<div class="body center">
+    return mount(`${q.img&&q.img.cover?pic(q,q.img.cover,q.img.coverAlt||q.title):q.cover}<div class="body center">
       <p class="chap">${esc(q.kicker)}</p><h1>${q.series?`<small>${esc(q.series)}</small>`:""}${esc(q.title)}</h1>
       <p class="story">${esc(q.tagline)}</p>
       <div class="nav col">
@@ -347,7 +393,8 @@ function render(){
   }
   if(st.p>=n)return renderEnd();
   const qq=q.questions[st.p],c=q.chapters[qq.ch],first=st.p===0||q.questions[st.p-1].ch!==qq.ch,cur=st.a[st.p];
-  mount(`${c.art||""}<div class="body"><p class="chap">${esc(c.name)}・${esc(c.title)}</p>
+  if(q.img){const nc=q.chapters[qq.ch+1];if(nc&&nc.img)new Image().src=IMG(q,nc.img);if(st.p>=n-2&&q.img.lake)new Image().src=IMG(q,q.img.lake)}
+  mount(`${c.img?pic(q,c.img,c.alt||c.title):(c.art||"")}<div class="body"><p class="chap">${esc(c.name)}・${esc(c.title)}</p>
     ${first?`<p class="story">${esc(c.text)}</p>`:""}
     <p class="ask">${esc(qq.ask)}</p>
     <div class="choices" role="group" aria-label="你的選擇">
@@ -429,10 +476,13 @@ function renderEnd(){
   window._result={type,per,kw,P};
   const allSlight=axes.every(ax=>ax.n&&Math.max(ax.ca,ax.cb)/ax.n<.7);
   const extra=per.extra&&per.extra.text?`<div class="extra"><b>${esc(per.extra.title||"")}</b>${esc(per.extra.text)}</div>`:"";
-  mount(`${per.art||sky}<div class="body"><p class="chap">${esc(q.ending.chap)}</p>
+  const lake=per.img&&q.img&&q.img.lake?`<div class="lake" role="img" aria-label="鏡湖的倒影：${esc(per.name)}"><img src="${esc(IMG(q,q.img.lake))}" alt=""><span class="ring"></span><span class="ring r2"></span><div class="spot"><img src="${esc(IMG(q,per.img))}" alt=""></div></div>`:"";
+  const perArt=per.img?`<figure class="persona-art">${pic(q,per.img,per.alt||per.name,"")}</figure>`:"";
+  mount(`${lake||per.art||sky}<div class="body"><p class="chap">${esc(q.ending.chap)}</p>
     <p class="story">${esc(q.ending.text)}</p>
     <div class="reveal"><h2 style="margin-bottom:4px">${esc(per.name)}${per.title?`・${esc(per.title)}`:""}</h2>
     <p class="type">${type}</p><p class="sub">${esc(kw)}</p>
+    ${perArt}
     <p>${esc(per.line)}</p>
     ${extra}
     <div class="nav col"><button class="btn" onclick="shareCard()">做一張我的${esc(cardName(q))}</button></div>
@@ -454,6 +504,7 @@ const cardName=q=>(q.card&&q.card.name)||"星辰卡";
 function artImage(q,per){
   // 把結果插畫轉成圖片；插畫裡的文字改由 canvas 用網站字型重畫
   return new Promise(res=>{
+    if(per.img&&q.img){const im=new Image();im.onload=()=>res({img:im,vb:[0,0,im.naturalWidth,im.naturalHeight],label:null});im.onerror=()=>res(null);im.src=IMG(q,per.img);return}
     if(!per.art)return res(null);
     let svg=per.art,label=null;
     const tm=svg.match(/<text([^>]*)>([^<]*)<\/text>/);
@@ -484,7 +535,7 @@ async function drawCard(useArt){
   const art=useArt&&cd.layout==="art"?await artImage(q,per):null;
   let y;
   if(art){
-    const aw=940,ah=Math.round(aw*art.vb[3]/art.vb[2]),ax=(W-aw)/2,ay=240;
+    const aw=Math.min(940,Math.round(820*art.vb[2]/art.vb[3])),ah=Math.round(aw*art.vb[3]/art.vb[2]),ax=(W-aw)/2,ay=240;
     x.save();rrect(x,ax,ay,aw,ah,28);x.clip();x.drawImage(art.img,ax,ay,aw,ah);x.restore();
     x.strokeStyle=line;x.globalAlpha=.6;x.lineWidth=3;rrect(x,ax,ay,aw,ah,28);x.stroke();x.globalAlpha=1;
     if(art.label){const k=aw/art.vb[2];x.fillStyle=art.label.fill;fit(art.label.text,art.label.bold?700:400,art.label.size*k,aw-60);x.fillText(art.label.text,ax+art.label.x*k,ay+art.label.y*k)}
