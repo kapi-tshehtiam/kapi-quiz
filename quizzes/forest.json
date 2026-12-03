@@ -1,0 +1,572 @@
+{
+ "id": "forest",
+ "version": 1,
+ "title": "森林深處的守護者",
+ "tagline": "和小刺蝟栗栗一起穿過霧語森林，找回月光種子，也遇見藏在你心裡的那隻動物。",
+ "kicker": "一段走進森林的故事",
+ "minutes": 6,
+ "theme": {
+  "light": {
+   "bg": "#E9E2D0",
+   "bg2": "#DCD3BC",
+   "page": "#F3EEE2",
+   "ink": "#5A4232",
+   "ink-soft": "#7D6655",
+   "gold": "#55703F",
+   "mist": "#6F8A5B",
+   "art-bg": "#F6F0E1",
+   "art-line": "#E2B65A",
+   "art-mist": "#8DB0A6",
+   "choice": "#FAF6EC",
+   "choice-line": "#CDBDA0",
+   "chosen": "#6F8A5B",
+   "chosen-ink": "#FAF6EC",
+   "honey": "#E2B65A"
+  },
+  "dark": {
+   "bg": "#1D2620",
+   "bg2": "#28332A",
+   "page": "#28332A",
+   "ink": "#EDE4CF",
+   "ink-soft": "#BFB39B",
+   "gold": "#B4CB9B",
+   "mist": "#9DB685",
+   "art-bg": "#F1EADA",
+   "art-line": "#E8C46E",
+   "art-mist": "#8DB0A6",
+   "choice": "#2F3B31",
+   "choice-line": "#4A5A4B",
+   "chosen": "#9DB685",
+   "chosen-ink": "#1D2620",
+   "honey": "#E8C46E"
+  }
+ },
+ "css": ".choice,.btn,.extra{border-radius:255px 18px 225px 16px/16px 225px 18px 255px}.page{border-radius:6px 6px 18px 18px}.rules li::before{background:var(--honey);color:#5A4232;border:0}.reveal-art .ripple{transform-box:fill-box;transform-origin:center;animation:fo-ripple 2.4s ease-out .2s both}.reveal-art .name{opacity:0;animation:fade 1.2s 1.6s forwards}@keyframes fo-ripple{from{opacity:1;transform:scaleX(.2)}to{opacity:0;transform:scaleX(1.4)}}@media (prefers-reduced-motion: reduce){.reveal-art .ripple{animation:none}.reveal-art .name{animation:none;opacity:1}}",
+ "card": {
+  "bg": "#3E4A3C",
+  "line": "#E2B65A",
+  "text": "#F3EEE2",
+  "mist": "#8DB0A6",
+  "name": "動物卡",
+  "label": "森林本命動物卡",
+  "layout": "art"
+ },
+ "defs": "<svg width=\"0\" height=\"0\" style=\"position:absolute\" aria-hidden=\"true\"><filter id=\"fo-rough\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".035\" numOctaves=\"2\" seed=\"3\"/><feDisplacementMap in=\"SourceGraphic\" scale=\"2.6\"/></filter><filter id=\"fo-wash\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".02\" numOctaves=\"3\" seed=\"8\"/><feDisplacementMap in=\"SourceGraphic\" scale=\"12\"/><feGaussianBlur stdDeviation=\"1.4\"/></filter><filter id=\"fo-glow\"><feGaussianBlur stdDeviation=\"3\"/></filter></svg>",
+ "cover": "<svg class=\"art\" viewBox=\"0 0 320 220\" role=\"img\" aria-label=\"月光下的霧語森林\"><path fill=\"#D7E0C6\" opacity=\"0.6\" filter=\"url(#fo-wash)\" d=\"M0 0h320v220H0z\"/><circle cx=\"236\" cy=\"52\" r=\"24\" fill=\"#F7EBC6\" filter=\"url(#fo-wash)\"/><circle cx=\"236\" cy=\"52\" r=\"38\" fill=\"#E2B65A\" opacity=\".2\" filter=\"url(#fo-glow)\"/><path fill=\"#55703F\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M40 86c31.2 0 48 26.4 40.8 55.199999999999996c16.8 9.6 12 40.8 -16.8 43.199999999999996h-50.4c-28.799999999999997-2-33.6-33.6-16.8-43.199999999999996c-7.199999999999999-28.799999999999997 9.6-55.199999999999996 43.199999999999996-55.199999999999996z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M40 170v-36M40 153.2l-9.6-9.6M40 146l10.799999999999999-10.799999999999999\"/></g><path fill=\"#6F8A5B\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M100 116c26 0 40 22 34 46c14 8 10 34 -14 36h-42c-24-2-28-28-14-36c-6-24 8-46 36-46z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M100 186v-30M100 172l-8-8M100 166l9-9\"/></g><path fill=\"#55703F\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M280 99c28.6 0 44 24.200000000000003 37.400000000000006 50.6c15.400000000000002 8.8 11 37.400000000000006 -15.400000000000002 39.6h-46.2c-26.400000000000002-2-30.800000000000004-30.800000000000004-15.400000000000002-39.6c-6.6000000000000005-26.400000000000002 8.8-50.6 39.6-50.6z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M280 176v-33M280 160.6l-8.8-8.8M280 154l9.9-9.9\"/></g><path fill=\"#7E9A68\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M220 134c20.8 0 32 17.6 27.200000000000003 36.800000000000004c11.200000000000001 6.4 8 27.200000000000003 -11.200000000000001 28.8h-33.6c-19.200000000000003-2-22.400000000000002-22.400000000000002-11.200000000000001-28.8c-4.800000000000001-19.200000000000003 6.4-36.800000000000004 28.8-36.800000000000004z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M220 190v-24M220 178.8l-6.4-6.4M220 174l7.2-7.2\"/></g><path fill=\"#B9C9A5\" opacity=\"0.7\" filter=\"url(#fo-wash)\" d=\"M0 190q80-24 160-4q80-20 160 0v34H0z\"/><g transform=\"translate(140 168)\"><path fill=\"#9C7A5E\" opacity=\"0.8\" filter=\"url(#fo-wash)\" d=\"M0 22c-4-18 12-26 26-24c12 2 18 12 16 24z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M0 22c-4-18 12-26 26-24c12 2 18 12 16 24zM5 7l-3-7M12 2l-1-8M20-1l1-8M29 0l4-7\"/><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M42 18c5 0 8-3 7-7c-2-3-7-2-7 2\"/><circle cx=\"44\" cy=\"13\" r=\"1.3\" fill=\"#7A5A43\"/></g></g><circle cx=\"60\" cy=\"70\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"60\" cy=\"70\" r=\"1.8\" fill=\"#E2B65A\"/><circle cx=\"120\" cy=\"40\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"120\" cy=\"40\" r=\"1.8\" fill=\"#E2B65A\"/><circle cx=\"170\" cy=\"100\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"170\" cy=\"100\" r=\"1.8\" fill=\"#E2B65A\"/><circle cx=\"300\" cy=\"110\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"300\" cy=\"110\" r=\"1.8\" fill=\"#E2B65A\"/><circle cx=\"30\" cy=\"120\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"30\" cy=\"120\" r=\"1.8\" fill=\"#E2B65A\"/></svg>",
+ "intro": {
+  "chap": "樹屋門口，掛著一張樹葉做的便條",
+  "title": "給第一次走進森林的你",
+  "paras": [
+   "旅人你好，森林裡的路會分岔，也會下雨。別擔心，栗栗會陪著你。"
+  ],
+  "rules": [
+   "旅途中有 20 個岔路口，每次從兩條路裡選一條。",
+   "兩條路都通往古橡樹，沒有對錯。選你<em>真的會走</em>的那條，不是你覺得應該走的那條。",
+   "猶豫的時候，跟著第一個念頭走。",
+   "想換條路也沒關係，隨時可以翻回上一頁重選。"
+  ],
+  "closing": "走到最後，鏡湖會讓你看見你的森林本命。",
+  "sign": "樹屋村　貓頭鷹婆婆",
+  "start": "出發吧"
+ },
+ "chapters": [
+  {
+   "name": "序章",
+   "title": "森林入口的邀請",
+   "text": "霧語森林最老的橡樹爺爺生病了，葉子一片片變灰。松鼠信差送來一封信：「森林需要一位旅人，到古橡樹之心找回月光種子。」你收拾好心情，來到森林入口的樹屋村。明天一早，你就要出發。",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 190\" role=\"img\" aria-label=\"森林入口的樹屋村與營火\"><path fill=\"#B9C9A5\" opacity=\"0.6\" filter=\"url(#fo-wash)\" d=\"M0 120q60-40 130-14q60-36 120-6q40-14 70 0v90H0z\"/><path fill=\"#A8A8A0\" opacity=\"0.55\" filter=\"url(#fo-wash)\" d=\"M222 30c34-6 66 18 58 46c18 10 6 40-20 36h-58c-30 2-36-30-14-38c-6-26 10-42 34-44z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M248 120v-34M248 100l-14-12M248 94l14-14M240 120c4-6 12-6 16 0\"/></g><path fill=\"#6F8A5B\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M40 75c23.400000000000002 0 36 19.8 30.6 41.4c12.6 7.2 9 30.6 -12.6 32.4h-37.800000000000004c-21.6-2-25.2-25.2-12.6-32.4c-5.4-21.6 7.2-41.4 32.4-41.4z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M40 138v-27M40 125.4l-7.2-7.2M40 120l8.1-8.1\"/></g><path fill=\"#7E9A68\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M80 97c18.2 0 28 15.399999999999999 23.799999999999997 32.199999999999996c9.799999999999999 5.6 7 23.799999999999997 -9.799999999999999 25.2h-29.4c-16.799999999999997-2-19.599999999999998-19.599999999999998-9.799999999999999-25.2c-4.199999999999999-16.799999999999997 5.6-32.199999999999996 25.2-32.199999999999996z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M80 146v-21M80 136.2l-5.6-5.6M80 132l6.3-6.3\"/></g><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M126 150V56M118 150V58\"/><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M104 92h38v-18l-19-14-19 14zM116 92v-10h10v10M100 92h46\"/><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M130 76h8v8h-8z\"/><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M150 44q22 10 46 2\"/></g><circle cx=\"156\" cy=\"48\" r=\"4\" fill=\"#E2B65A\" filter=\"url(#fo-glow)\" opacity=\".9\"/><circle cx=\"156\" cy=\"48\" r=\"2.3\" fill=\"#E2B65A\"/><circle cx=\"170\" cy=\"51\" r=\"4\" fill=\"#E2B65A\" filter=\"url(#fo-glow)\" opacity=\".9\"/><circle cx=\"170\" cy=\"51\" r=\"2.3\" fill=\"#E2B65A\"/><circle cx=\"184\" cy=\"48\" r=\"4\" fill=\"#E2B65A\" filter=\"url(#fo-glow)\" opacity=\".9\"/><circle cx=\"184\" cy=\"48\" r=\"2.3\" fill=\"#E2B65A\"/><path fill=\"#E2B65A\" opacity=\"0.7\" filter=\"url(#fo-wash)\" d=\"M178 160c-6-12 4-18 4-28c8 8 14 14 10 28z\"/><path fill=\"#B65A4A\" opacity=\"0.6\" filter=\"url(#fo-wash)\" d=\"M182 160c-2-8 4-12 4-18c4 6 6 12 4 18z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M166 166l38-8M168 158l36 8\"/></g><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M30 176q20-4 40 0M220 176q30-4 60 0\"/></g></svg>"
+  },
+  {
+   "name": "第一章",
+   "title": "蘑菇小徑",
+   "text": "害羞的小刺蝟栗栗自告奮勇當你的嚮導。小徑兩旁長滿會在傍晚發光的蘑菇。",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 190\" role=\"img\" aria-label=\"長滿發光蘑菇的小徑與小刺蝟栗栗\"><path fill=\"#C3D1AE\" opacity=\"0.6\" filter=\"url(#fo-wash)\" d=\"M0 0h320v190H0z\" opacity=\".35\"/><path fill=\"#D9C7A3\" opacity=\"0.75\" filter=\"url(#fo-wash)\" d=\"M120 190c10-40 60-60 70-100c6-24 30-40 60-44l14 6c-26 8-42 22-46 44c-8 44-56 62-60 94z\"/><path fill=\"#6F8A5B\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M40 57c23.400000000000002 0 36 19.8 30.6 41.4c12.6 7.2 9 30.6 -12.6 32.4h-37.800000000000004c-21.6-2-25.2-25.2-12.6-32.4c-5.4-21.6 7.2-41.4 32.4-41.4z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M40 120v-27M40 107.4l-7.2-7.2M40 102l8.1-8.1\"/></g><path fill=\"#7E9A68\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M286 54c20.8 0 32 17.6 27.200000000000003 36.800000000000004c11.200000000000001 6.4 8 27.200000000000003 -11.200000000000001 28.8h-33.6c-19.200000000000003-2-22.400000000000002-22.400000000000002-11.200000000000001-28.8c-4.800000000000001-19.200000000000003 6.4-36.800000000000004 28.8-36.800000000000004z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M286 110v-24M286 98.8l-6.4-6.4M286 94l7.2-7.2\"/></g><ellipse cx=\"70\" cy=\"146\" rx=\"20\" ry=\"12\" fill=\"#E2B65A\" opacity=\".35\" filter=\"url(#fo-glow)\"/><path fill=\"#E2B65A\" opacity=\"0.85\" filter=\"url(#fo-wash)\" d=\"M56 148q14-20 28 0z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M56 148q14-20 28 0zM66 148v12M74 148v12\"/></g><circle cx=\"65\" cy=\"142\" r=\"2\" fill=\"#FAF6EC\"/><ellipse cx=\"96\" cy=\"140.2\" rx=\"14\" ry=\"8.399999999999999\" fill=\"#E2B65A\" opacity=\".35\" filter=\"url(#fo-glow)\"/><path fill=\"#E2B65A\" opacity=\"0.85\" filter=\"url(#fo-wash)\" d=\"M86.2 141.6q9.799999999999999-14 19.599999999999998 0z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M86.2 141.6q9.799999999999999-14 19.599999999999998 0zM93.2 141.6v8.399999999999999M98.8 141.6v8.399999999999999\"/></g><circle cx=\"92.5\" cy=\"137.4\" r=\"1.4\" fill=\"#FAF6EC\"/><ellipse cx=\"236\" cy=\"137.4\" rx=\"18\" ry=\"10.8\" fill=\"#E2B65A\" opacity=\".35\" filter=\"url(#fo-glow)\"/><path fill=\"#E2B65A\" opacity=\"0.85\" filter=\"url(#fo-wash)\" d=\"M223.4 139.2q12.6-18 25.2 0z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M223.4 139.2q12.6-18 25.2 0zM232.4 139.2v10.8M239.6 139.2v10.8\"/></g><circle cx=\"231.5\" cy=\"133.8\" r=\"1.8\" fill=\"#FAF6EC\"/><ellipse cx=\"260\" cy=\"156.2\" rx=\"14\" ry=\"8.399999999999999\" fill=\"#E2B65A\" opacity=\".35\" filter=\"url(#fo-glow)\"/><path fill=\"#E2B65A\" opacity=\"0.85\" filter=\"url(#fo-wash)\" d=\"M250.2 157.6q9.799999999999999-14 19.599999999999998 0z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M250.2 157.6q9.799999999999999-14 19.599999999999998 0zM257.2 157.6v8.399999999999999M262.8 157.6v8.399999999999999\"/></g><circle cx=\"256.5\" cy=\"153.4\" r=\"1.4\" fill=\"#FAF6EC\"/><ellipse cx=\"212\" cy=\"113.6\" rx=\"12\" ry=\"7.199999999999999\" fill=\"#E2B65A\" opacity=\".35\" filter=\"url(#fo-glow)\"/><path fill=\"#E2B65A\" opacity=\"0.85\" filter=\"url(#fo-wash)\" d=\"M203.6 114.8q8.4-12 16.8 0z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M203.6 114.8q8.4-12 16.8 0zM209.6 114.8v7.199999999999999M214.4 114.8v7.199999999999999\"/></g><circle cx=\"209\" cy=\"111.2\" r=\"1.2\" fill=\"#FAF6EC\"/><g transform=\"translate(150 132)\"><path fill=\"#9C7A5E\" opacity=\"0.75\" filter=\"url(#fo-wash)\" d=\"M0 26c-4-22 14-32 32-30c14 2 22 14 20 30z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M0 26c-4-22 14-32 32-30c14 2 22 14 20 30zM6 8l-4-8M14 2l-2-9M24-2l1-9M34-2l4-8M44 4l6-6\"/><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M52 22c6 0 10-4 8-8c-3-4-8-2-8 2\"/><circle cx=\"54\" cy=\"16\" r=\"1.4\" fill=\"#7A5A43\"/><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M60 14l12-22M72-8v8\"/></g><rect x=\"66\" y=\"0\" width=\"12\" height=\"14\" rx=\"4\" fill=\"#E2B65A\" opacity=\"0.9\" filter=\"url(#fo-wash)\"/><circle cx=\"72\" cy=\"7\" r=\"9\" fill=\"#E2B65A\" opacity=\".45\" filter=\"url(#fo-glow)\"/></g></svg>"
+  },
+  {
+   "name": "第二章",
+   "title": "河狸的水壩",
+   "text": "第三天，一條湍急的溪流擋住去路，溪上有一座河狸築起的木枝水壩。",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 190\" role=\"img\" aria-label=\"溪流上的河狸水壩\"><path fill=\"#6F8A5B\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M30 40c20.8 0 32 17.6 27.200000000000003 36.800000000000004c11.200000000000001 6.4 8 27.200000000000003 -11.200000000000001 28.8h-33.6c-19.200000000000003-2-22.400000000000002-22.400000000000002-11.200000000000001-28.8c-4.800000000000001-19.200000000000003 6.4-36.800000000000004 28.8-36.800000000000004z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M30 96v-24M30 84.8l-6.4-6.4M30 80l7.2-7.2\"/></g><path fill=\"#7E9A68\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M290 32.5c22.099999999999998 0 34 18.7 28.9 39.1c11.9 6.8 8.5 28.9 -11.9 30.599999999999998h-35.699999999999996c-20.4-2-23.8-23.8-11.9-30.599999999999998c-5.1-20.4 6.8-39.1 30.599999999999998-39.1z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M290 92v-25.5M290 80.1l-6.8-6.8M290 75l7.6499999999999995-7.6499999999999995\"/></g><path fill=\"#B9C9A5\" opacity=\"0.55\" filter=\"url(#fo-wash)\" d=\"M0 96q80-20 160 0t160 0v20H0z\"/><path fill=\"#8DB0A6\" opacity=\"0.7\" filter=\"url(#fo-wash)\" d=\"M0 110h320v80H0z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M20 130q20-4 40 0M90 150q24-5 48 0M190 136q22-4 44 0M250 166q22-4 44 0M40 172q20-4 40 0\"/></g><path fill=\"#9C7A5E\" opacity=\"0.85\" filter=\"url(#fo-wash)\" d=\"M110 128q50-16 100 0l-6 18q-44-12-88 0z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M108 130l104-4M112 138l96 2M116 144l90-2M120 124l-8 22M138 120l-4 26M160 118v28M182 120l4 26M200 124l8 22\"/></g><g transform=\"translate(212 98)\"><path fill=\"#8A6A4E\" opacity=\"0.85\" filter=\"url(#fo-wash)\" d=\"M0 26c-2-16 10-26 24-24c12 2 18 12 16 24z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M0 26c-2-16 10-26 24-24c12 2 18 12 16 24zM34 6c6-6 14-2 12 4c-2 4-8 4-10 2M-2 22c-14 2-18 8-14 12c6 2 12-2 14-6\"/><circle cx=\"38\" cy=\"8\" r=\"1.4\" fill=\"#7A5A43\"/></g></g><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M60 88l-8-22M54 74l8-4M262 84l6-18\"/></g></svg>"
+  },
+  {
+   "name": "第三章",
+   "title": "螢火谷",
+   "text": "東邊的路把你帶到螢火谷。今晚剛好是一年一度的點燈祭，森林各處的動物都來了。",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 190\" role=\"img\" aria-label=\"夜裡滿是螢火蟲的山谷\"><rect width=\"320\" height=\"190\" fill=\"#3E4A3C\" opacity=\".88\" filter=\"url(#fo-wash)\"/><path fill=\"#2E3A2E\" opacity=\"0.9\" filter=\"url(#fo-wash)\" d=\"M0 120q50-40 100-10q50-40 120-4q50-26 100 0v84H0z\"/><circle cx=\"262\" cy=\"34\" r=\"14\" fill=\"#F3EEE2\" opacity=\".9\" filter=\"url(#fo-rough)\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#D8C7A6\" stroke-width=\"2\" fill=\"#6B5240\" d=\"M24 150v-14c0-5 32-5 32 0v14z\"/><ellipse cx=\"40\" cy=\"136\" rx=\"16\" ry=\"4\" stroke=\"#D8C7A6\" stroke-width=\"1.6\" fill=\"#8A6A4E\"/></g><g filter=\"url(#fo-rough)\"><path stroke=\"#D8C7A6\" stroke-width=\"2\" fill=\"#6B5240\" d=\"M94 160v-14c0-5 32-5 32 0v14z\"/><ellipse cx=\"110\" cy=\"146\" rx=\"16\" ry=\"4\" stroke=\"#D8C7A6\" stroke-width=\"1.6\" fill=\"#8A6A4E\"/></g><g filter=\"url(#fo-rough)\"><path stroke=\"#D8C7A6\" stroke-width=\"2\" fill=\"#6B5240\" d=\"M174 152v-14c0-5 32-5 32 0v14z\"/><ellipse cx=\"190\" cy=\"138\" rx=\"16\" ry=\"4\" stroke=\"#D8C7A6\" stroke-width=\"1.6\" fill=\"#8A6A4E\"/></g><g filter=\"url(#fo-rough)\"><path stroke=\"#D8C7A6\" stroke-width=\"2\" fill=\"#6B5240\" d=\"M246 162v-14c0-5 32-5 32 0v14z\"/><ellipse cx=\"262\" cy=\"148\" rx=\"16\" ry=\"4\" stroke=\"#D8C7A6\" stroke-width=\"1.6\" fill=\"#8A6A4E\"/></g><circle cx=\"6\" cy=\"16\" r=\"4.199999999999999\" fill=\"#E2B65A\" opacity=\".35\" filter=\"url(#fo-glow)\"/><circle cx=\"6\" cy=\"16\" r=\"1.4\" fill=\"#F1D48A\"/><circle cx=\"59\" cy=\"53\" r=\"6\" fill=\"#E2B65A\" opacity=\".35\" filter=\"url(#fo-glow)\"/><circle cx=\"59\" cy=\"53\" r=\"2\" fill=\"#F1D48A\"/><circle cx=\"112\" cy=\"90\" r=\"7.799999999999999\" fill=\"#E2B65A\" opacity=\".35\" filter=\"url(#fo-glow)\"/><circle cx=\"112\" cy=\"90\" r=\"2.5999999999999996\" fill=\"#F1D48A\"/><circle cx=\"165\" cy=\"127\" r=\"4.199999999999999\" fill=\"#E2B65A\" opacity=\".35\" filter=\"url(#fo-glow)\"/><circle cx=\"165\" cy=\"127\" r=\"1.4\" fill=\"#F1D48A\"/><circle cx=\"218\" cy=\"44\" r=\"6\" fill=\"#E2B65A\" opacity=\".35\" filter=\"url(#fo-glow)\"/><circle cx=\"218\" cy=\"44\" r=\"2\" fill=\"#F1D48A\"/><circle cx=\"271\" cy=\"81\" r=\"7.799999999999999\" fill=\"#E2B65A\" opacity=\".35\" filter=\"url(#fo-glow)\"/><circle cx=\"271\" cy=\"81\" r=\"2.5999999999999996\" fill=\"#F1D48A\"/><circle cx=\"14\" cy=\"118\" r=\"4.199999999999999\" fill=\"#E2B65A\" opacity=\".35\" filter=\"url(#fo-glow)\"/><circle cx=\"14\" cy=\"118\" r=\"1.4\" fill=\"#F1D48A\"/><circle cx=\"67\" cy=\"35\" r=\"6\" fill=\"#E2B65A\" opacity=\".35\" filter=\"url(#fo-glow)\"/><circle cx=\"67\" cy=\"35\" r=\"2\" fill=\"#F1D48A\"/><circle cx=\"120\" cy=\"72\" r=\"7.799999999999999\" fill=\"#E2B65A\" opacity=\".35\" filter=\"url(#fo-glow)\"/><circle cx=\"120\" cy=\"72\" r=\"2.5999999999999996\" fill=\"#F1D48A\"/><circle cx=\"173\" cy=\"109\" r=\"4.199999999999999\" fill=\"#E2B65A\" opacity=\".35\" filter=\"url(#fo-glow)\"/><circle cx=\"173\" cy=\"109\" r=\"1.4\" fill=\"#F1D48A\"/><circle cx=\"226\" cy=\"26\" r=\"6\" fill=\"#E2B65A\" opacity=\".35\" filter=\"url(#fo-glow)\"/><circle cx=\"226\" cy=\"26\" r=\"2\" fill=\"#F1D48A\"/><circle cx=\"279\" cy=\"63\" r=\"7.799999999999999\" fill=\"#E2B65A\" opacity=\".35\" filter=\"url(#fo-glow)\"/><circle cx=\"279\" cy=\"63\" r=\"2.5999999999999996\" fill=\"#F1D48A\"/><circle cx=\"22\" cy=\"100\" r=\"4.199999999999999\" fill=\"#E2B65A\" opacity=\".35\" filter=\"url(#fo-glow)\"/><circle cx=\"22\" cy=\"100\" r=\"1.4\" fill=\"#F1D48A\"/><circle cx=\"75\" cy=\"17\" r=\"6\" fill=\"#E2B65A\" opacity=\".35\" filter=\"url(#fo-glow)\"/><circle cx=\"75\" cy=\"17\" r=\"2\" fill=\"#F1D48A\"/><circle cx=\"128\" cy=\"54\" r=\"7.799999999999999\" fill=\"#E2B65A\" opacity=\".35\" filter=\"url(#fo-glow)\"/><circle cx=\"128\" cy=\"54\" r=\"2.5999999999999996\" fill=\"#F1D48A\"/><circle cx=\"181\" cy=\"91\" r=\"4.199999999999999\" fill=\"#E2B65A\" opacity=\".35\" filter=\"url(#fo-glow)\"/><circle cx=\"181\" cy=\"91\" r=\"1.4\" fill=\"#F1D48A\"/><circle cx=\"234\" cy=\"128\" r=\"6\" fill=\"#E2B65A\" opacity=\".35\" filter=\"url(#fo-glow)\"/><circle cx=\"234\" cy=\"128\" r=\"2\" fill=\"#F1D48A\"/><circle cx=\"287\" cy=\"45\" r=\"7.799999999999999\" fill=\"#E2B65A\" opacity=\".35\" filter=\"url(#fo-glow)\"/><circle cx=\"287\" cy=\"45\" r=\"2.5999999999999996\" fill=\"#F1D48A\"/><circle cx=\"30\" cy=\"82\" r=\"4.199999999999999\" fill=\"#E2B65A\" opacity=\".35\" filter=\"url(#fo-glow)\"/><circle cx=\"30\" cy=\"82\" r=\"1.4\" fill=\"#F1D48A\"/><circle cx=\"83\" cy=\"119\" r=\"6\" fill=\"#E2B65A\" opacity=\".35\" filter=\"url(#fo-glow)\"/><circle cx=\"83\" cy=\"119\" r=\"2\" fill=\"#F1D48A\"/><circle cx=\"136\" cy=\"36\" r=\"7.799999999999999\" fill=\"#E2B65A\" opacity=\".35\" filter=\"url(#fo-glow)\"/><circle cx=\"136\" cy=\"36\" r=\"2.5999999999999996\" fill=\"#F1D48A\"/><circle cx=\"189\" cy=\"73\" r=\"4.199999999999999\" fill=\"#E2B65A\" opacity=\".35\" filter=\"url(#fo-glow)\"/><circle cx=\"189\" cy=\"73\" r=\"1.4\" fill=\"#F1D48A\"/><circle cx=\"242\" cy=\"110\" r=\"6\" fill=\"#E2B65A\" opacity=\".35\" filter=\"url(#fo-glow)\"/><circle cx=\"242\" cy=\"110\" r=\"2\" fill=\"#F1D48A\"/><circle cx=\"295\" cy=\"27\" r=\"7.799999999999999\" fill=\"#E2B65A\" opacity=\".35\" filter=\"url(#fo-glow)\"/><circle cx=\"295\" cy=\"27\" r=\"2.5999999999999996\" fill=\"#F1D48A\"/><circle cx=\"38\" cy=\"64\" r=\"4.199999999999999\" fill=\"#E2B65A\" opacity=\".35\" filter=\"url(#fo-glow)\"/><circle cx=\"38\" cy=\"64\" r=\"1.4\" fill=\"#F1D48A\"/><circle cx=\"91\" cy=\"101\" r=\"6\" fill=\"#E2B65A\" opacity=\".35\" filter=\"url(#fo-glow)\"/><circle cx=\"91\" cy=\"101\" r=\"2\" fill=\"#F1D48A\"/><circle cx=\"144\" cy=\"18\" r=\"7.799999999999999\" fill=\"#E2B65A\" opacity=\".35\" filter=\"url(#fo-glow)\"/><circle cx=\"144\" cy=\"18\" r=\"2.5999999999999996\" fill=\"#F1D48A\"/><circle cx=\"197\" cy=\"55\" r=\"4.199999999999999\" fill=\"#E2B65A\" opacity=\".35\" filter=\"url(#fo-glow)\"/><circle cx=\"197\" cy=\"55\" r=\"1.4\" fill=\"#F1D48A\"/><circle cx=\"250\" cy=\"92\" r=\"6\" fill=\"#E2B65A\" opacity=\".35\" filter=\"url(#fo-glow)\"/><circle cx=\"250\" cy=\"92\" r=\"2\" fill=\"#F1D48A\"/><circle cx=\"303\" cy=\"129\" r=\"7.799999999999999\" fill=\"#E2B65A\" opacity=\".35\" filter=\"url(#fo-glow)\"/><circle cx=\"303\" cy=\"129\" r=\"2.5999999999999996\" fill=\"#F1D48A\"/><circle cx=\"46\" cy=\"46\" r=\"4.199999999999999\" fill=\"#E2B65A\" opacity=\".35\" filter=\"url(#fo-glow)\"/><circle cx=\"46\" cy=\"46\" r=\"1.4\" fill=\"#F1D48A\"/><circle cx=\"99\" cy=\"83\" r=\"6\" fill=\"#E2B65A\" opacity=\".35\" filter=\"url(#fo-glow)\"/><circle cx=\"99\" cy=\"83\" r=\"2\" fill=\"#F1D48A\"/><circle cx=\"152\" cy=\"120\" r=\"7.799999999999999\" fill=\"#E2B65A\" opacity=\".35\" filter=\"url(#fo-glow)\"/><circle cx=\"152\" cy=\"120\" r=\"2.5999999999999996\" fill=\"#F1D48A\"/><circle cx=\"205\" cy=\"37\" r=\"4.199999999999999\" fill=\"#E2B65A\" opacity=\".35\" filter=\"url(#fo-glow)\"/><circle cx=\"205\" cy=\"37\" r=\"1.4\" fill=\"#F1D48A\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#D8C7A6\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" d=\"M20 60q40 14 80 0q40 14 80 0\"/></g></svg>"
+  },
+  {
+   "name": "第四章",
+   "title": "暴雨",
+   "text": "離開螢火谷的第二天，烏雲壓得好低。暴雨嘩啦啦落下，山坡變得又濕又滑。",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 190\" role=\"img\" aria-label=\"暴雨與被沖斷的木橋\"><rect width=\"320\" height=\"190\" fill=\"#9AA79A\" opacity=\".45\" filter=\"url(#fo-wash)\"/><path fill=\"#7D8A80\" opacity=\"0.7\" filter=\"url(#fo-wash)\" d=\"M10 26c20-20 60-16 70 2c20-14 56-6 58 14c14 14-6 26-24 22H34C10 64-4 44 10 26z\"/><path fill=\"#7D8A80\" opacity=\"0.6\" filter=\"url(#fo-wash)\" d=\"M170 18c24-16 64-8 70 10c22-8 54 6 50 24c10 16-10 22-28 18h-80c-26 2-34-24-12-34z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M-6 60l-8 16\"/><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M23 77l-8 16\"/><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M52 94l-8 16\"/><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M81 111l-8 16\"/><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M110 128l-8 16\"/><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M139 75l-8 16\"/><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M168 92l-8 16\"/><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M197 109l-8 16\"/><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M226 126l-8 16\"/><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M255 73l-8 16\"/><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M284 90l-8 16\"/><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M313 107l-8 16\"/><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M12 124l-8 16\"/><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M41 71l-8 16\"/><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M70 88l-8 16\"/><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M99 105l-8 16\"/><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M128 122l-8 16\"/><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M157 69l-8 16\"/><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M186 86l-8 16\"/><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M215 103l-8 16\"/><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M244 120l-8 16\"/><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M273 67l-8 16\"/><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M302 84l-8 16\"/><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M1 101l-8 16\"/><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M30 118l-8 16\"/><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M59 65l-8 16\"/></g><path fill=\"#8DB0A6\" opacity=\"0.7\" filter=\"url(#fo-wash)\" d=\"M100 170q60-12 120 0v20H100z\"/><path fill=\"#6F8A5B\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M0 140q40-10 100 6v44H0zM220 146q50-16 100-6v50H220z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M60 146l50-4l14 8M210 150l-14-10l50 2\"/><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M70 146v20M96 144v22M232 148v20M256 146v22\"/><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M122 150l8 18M196 140l-6 20\"/></g><g transform=\"translate(36 98)\"><path fill=\"#6F8A5B\" opacity=\"0.85\" filter=\"url(#fo-wash)\" d=\"M0 18q30-30 60 0q-30-6-60 0z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M0 18q30-30 60 0q-30-6-60 0zM30 10v34\"/></g><g filter=\"url(#fo-rough)\"><circle stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" cx=\"24\" cy=\"32\" r=\"6\"/><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M24 38v12M18 44h12\"/></g></g></svg>"
+  },
+  {
+   "name": "終章",
+   "title": "古橡樹之心",
+   "text": "橋修好了。你和栗栗終於走到森林最深處，古橡樹之心就在眼前。",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 190\" role=\"img\" aria-label=\"古橡樹與森林守護者白鹿\"><path fill=\"#C3D1AE\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M0 0h320v190H0z\"/><path fill=\"#6F8A5B\" opacity=\"0.6\" filter=\"url(#fo-wash)\" d=\"M70 20c50-26 140-26 180 0c40 10 50 50 20 64c-20 14-200 14-220 0c-30-14-20-54 20-64z\"/><path fill=\"#9C7A5E\" opacity=\"0.8\" filter=\"url(#fo-wash)\" d=\"M126 190c10-40 6-80 0-110h68c-6 30-10 70 0 110z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M126 190c10-40 6-80 0-110M194 80c-6 30-10 70 0 110M126 80c-20-6-30-20-40-30M194 80c20-6 30-20 40-30M160 80v-24\"/><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M142 176v-44c0-18 36-18 36 0v44z\"/><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M146 136q6 8 2 18q6 6 0 14M174 136q-6 8-2 18q-6 6 0 14\"/></g><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M152 146c-2-4 2-6 4-4M156 148c2-4 6-2 4 2\"/></g><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M166 156c-2-4 2-6 4-4M170 158c2-4 6-2 4 2\"/></g><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M154 166c-2-4 2-6 4-4M158 168c2-4 6-2 4 2\"/></g><g transform=\"translate(232 114)\"><path fill=\"#FAF6EC\" filter=\"url(#fo-wash)\" d=\"M0 30c0-14 12-18 26-18h20c6-12 16-16 20-10c-2 6-6 10-10 12v36H44V36H16v14H6z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M6 50V30c0-14 12-18 26-18h14M46 12c6-12 16-16 20-10c-2 6-6 10-10 12v36M16 50V38M44 50V38M58 4l-4-12M54-4l-6-4M62 2l6-12M66-6l6 0\"/><circle cx=\"60\" cy=\"8\" r=\"1.3\" fill=\"#7A5A43\"/></g></g><circle cx=\"40\" cy=\"40\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"40\" cy=\"40\" r=\"1.8\" fill=\"#E2B65A\"/><circle cx=\"70\" cy=\"120\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"70\" cy=\"120\" r=\"1.8\" fill=\"#E2B65A\"/><circle cx=\"280\" cy=\"30\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"280\" cy=\"30\" r=\"1.8\" fill=\"#E2B65A\"/><circle cx=\"290\" cy=\"150\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"290\" cy=\"150\" r=\"1.8\" fill=\"#E2B65A\"/><circle cx=\"30\" cy=\"160\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"30\" cy=\"160\" r=\"1.8\" fill=\"#E2B65A\"/></svg>"
+  }
+ ],
+ "questions": [
+  {
+   "ch": 0,
+   "ask": "樹屋村為你辦了一場歡迎營火晚會。你會：",
+   "a": {
+    "text": "坐到營火中間，和兔子、刺蝟們聊天，打聽森林裡的傳說",
+    "v": "E"
+   },
+   "b": {
+    "text": "謝過大家，早點回樹屋，一個人整理背包，聽著蟲鳴想想明天的路",
+    "v": "I"
+   }
+  },
+  {
+   "ch": 0,
+   "ask": "貓頭鷹婆婆給你一張手繪地圖。你第一眼注意到的是：",
+   "a": {
+    "text": "地圖邊緣畫著一隻閉著眼睛的鹿，旁邊寫著「跟著不會說話的歌聲走」，你忍不住一直想它的意思",
+    "v": "N"
+   },
+   "b": {
+    "text": "地圖上標著溪流、岔路和每段路要走多久，你拿出筆一一記下",
+    "v": "S"
+   }
+  },
+  {
+   "ch": 0,
+   "ask": "出發前，你要準備行囊。你會：",
+   "a": {
+    "text": "先列清單，算好要走幾天、帶多少乾糧和水，雨具也不能忘",
+    "v": "J"
+   },
+   "b": {
+    "text": "先打開背包看看有什麼，邊收邊想，想到再補",
+    "v": "P"
+   }
+  },
+  {
+   "ch": 1,
+   "ask": "栗栗踩到滑溜的蘑菇摔了一跤，唯一的燈籠也摔破了，他眼眶紅紅地看著你。你會：",
+   "a": {
+    "text": "先抱抱他，告訴他燈籠可以再想辦法，人沒事最重要",
+    "v": "F"
+   },
+   "b": {
+    "text": "先看看還剩下什麼光源，估算天黑前還能走多遠",
+    "v": "T"
+   }
+  },
+  {
+   "ch": 1,
+   "ask": "夜裡你們在蘑菇圈旁露營，一群小田鼠邀你一起跳圈圈舞。你會：",
+   "a": {
+    "text": "在旁邊拍手看大家跳，之後躺到草地上一個人看星星",
+    "v": "I"
+   },
+   "b": {
+    "text": "加入他們，還教大家一個你知道的新遊戲",
+    "v": "E"
+   }
+  },
+  {
+   "ch": 2,
+   "ask": "要過溪之前，你最想先弄清楚的是：",
+   "a": {
+    "text": "水流有多急、哪裡比較淺、有沒有石頭可以踩著過去",
+    "v": "S"
+   },
+   "b": {
+    "text": "河狸為什麼偏偏在這裡築壩？水壩後面會不會藏著什麼線索",
+    "v": "N"
+   }
+  },
+  {
+   "ch": 2,
+   "ask": "河狸爸爸說可以讓你從水壩上走過去，但要用一半的乾糧交換。他說今年冬天家裡剛生了三隻小河狸。你會：",
+   "a": {
+    "text": "先看看有沒有別的路可走，算算交換之後乾糧還夠不夠，再決定",
+    "v": "T"
+   },
+   "b": {
+    "text": "想到三隻小河狸，你願意先把乾糧分給他們",
+    "v": "F"
+   }
+  },
+  {
+   "ch": 2,
+   "ask": "過了溪，地上的線索指向兩個方向：東邊的螢火谷和北邊的松林。栗栗提議你們分頭找。你會：",
+   "a": {
+    "text": "先約好會合的時間地點，還有迷路時的暗號，說清楚再出發",
+    "v": "J"
+   },
+   "b": {
+    "text": "方向對了就好，到了那裡再看情況",
+    "v": "P"
+   }
+  },
+  {
+   "ch": 3,
+   "ask": "聽說祭典上有誰見過月光種子。你會：",
+   "a": {
+    "text": "走進熱鬧的人群，和每位遇到的動物聊聊，從閒談裡找線索",
+    "v": "E"
+   },
+   "b": {
+    "text": "找一個安靜的樹樁坐下，先觀察，再找一兩位看起來知情的動物好好談",
+    "v": "I"
+   }
+  },
+  {
+   "ch": 3,
+   "ask": "最年長的老螢火蟲告訴你：「種子只在影子最短的時候發光。」你會：",
+   "a": {
+    "text": "隔天在空地插一根樹枝，從早到晚記錄影子什麼時候最短",
+    "v": "S"
+   },
+   "b": {
+    "text": "坐下來想：「影子最短」也許是正午，也許是心裡最沒有陰影的時刻",
+    "v": "N"
+   }
+  },
+  {
+   "ch": 3,
+   "ask": "螢火蟲們邀你多留兩晚，看一年只有一次的「千燈夜」。但你原本計畫明天就出發。你會：",
+   "a": {
+    "text": "留下來！計畫可以改，說不定千燈夜會有意想不到的收穫",
+    "v": "P"
+   },
+   "b": {
+    "text": "謝謝大家的好意，還是照原計畫出發，免得耽誤橡樹爺爺",
+    "v": "J"
+   }
+  },
+  {
+   "ch": 3,
+   "ask": "松鼠信差氣呼呼地跑來：栗栗偷偷吃掉了要帶給橡樹爺爺的蜂蜜。栗栗低著頭不說話。你會：",
+   "a": {
+    "text": "先蹲下來問栗栗發生了什麼事，聽他說完，再讓他和松鼠和好",
+    "v": "F"
+   },
+   "b": {
+    "text": "約定好的事就該做到，請栗栗想辦法把蜂蜜補回來",
+    "v": "T"
+   }
+  },
+  {
+   "ch": 3,
+   "ask": "旅程走了一半，你有點累了。最能讓你恢復精神的是：",
+   "a": {
+    "text": "去熱鬧的林間市集逛逛，認識新的動物朋友",
+    "v": "E"
+   },
+   "b": {
+    "text": "找一片安靜的苔蘚地，一個人寫日記、發發呆",
+    "v": "I"
+   }
+  },
+  {
+   "ch": 3,
+   "ask": "你在一棵空心樹裡發現上一位旅人留下的筆記本。讀著讀著，最吸引你的是：",
+   "a": {
+    "text": "他寫下的夢，還有他猜想的森林祕密",
+    "v": "N"
+   },
+   "b": {
+    "text": "他記錄的能吃的野果、躲雨的地方和幾條捷徑",
+    "v": "S"
+   }
+  },
+  {
+   "ch": 4,
+   "ask": "背包太重，爬不上山坡，必須丟掉一些東西。其中有一條栗栗媽媽親手織給他的毛毯，又厚又重。你會：",
+   "a": {
+    "text": "依照重量和用處排順序，毛毯太重，也只能先放下",
+    "v": "T"
+   },
+   "b": {
+    "text": "寧可多丟幾樣別的東西，也要保住那條對栗栗很重要的毛毯",
+    "v": "F"
+   }
+  },
+  {
+   "ch": 4,
+   "ask": "雨停了，但唯一的木橋被沖斷，修好要兩天。你會怎麼安排這兩天？",
+   "a": {
+    "text": "先把最要緊的部分修好，其他時間大家看狀況輪流休息和探索",
+    "v": "P"
+   },
+   "b": {
+    "text": "排好修橋的進度，分配好每個人什麼時候做什麼",
+    "v": "J"
+   }
+  },
+  {
+   "ch": 4,
+   "ask": "修橋時，木頭總是一放上去就滑落。你會：",
+   "a": {
+    "text": "自己先安靜想一想，想出辦法再告訴大家",
+    "v": "I"
+   },
+   "b": {
+    "text": "把大家叫過來一起討論，邊說邊想，點子常常就冒出來了",
+    "v": "E"
+   }
+  },
+  {
+   "ch": 5,
+   "ask": "樹洞前有一扇藤蔓門，上面刻滿各種動物的足跡。你會：",
+   "a": {
+    "text": "從最清楚的足跡開始，一個一個按按看，觀察每一次的變化",
+    "v": "S"
+   },
+   "b": {
+    "text": "先退後幾步看整扇門，猜出足跡排列的規則再動手",
+    "v": "N"
+   }
+  },
+  {
+   "ch": 5,
+   "ask": "藤蔓門打開，森林守護者白鹿走了出來，輕聲問你：「為什麼月光種子該交給你？」你會：",
+   "a": {
+    "text": "說明你們一路解開了哪些謎題，以及你打算怎麼種下它、照顧它",
+    "v": "T"
+   },
+   "b": {
+    "text": "講橡樹爺爺的故事，還有一路上栗栗和大家的心意",
+    "v": "F"
+   }
+  },
+  {
+   "ch": 5,
+   "ask": "種子種下了，橡樹爺爺的葉子慢慢變回綠色。白鹿問你接下來想做什麼。你會：",
+   "a": {
+    "text": "你已經想好了：回家整理旅行日記，明年春天再回來看新芽",
+    "v": "J"
+   },
+   "b": {
+    "text": "還沒決定，森林裡還有好多沒去過的地方，走到哪算到哪",
+    "v": "P"
+   }
+  }
+ ],
+ "axes": [
+  {
+   "a": "E",
+   "b": "I",
+   "label": "你如何充電",
+   "na": "外向 E",
+   "nb": "內向 I",
+   "da": "從與人相處中獲得能量，邊說邊想",
+   "db": "從獨處與安靜中獲得能量，想清楚再說"
+  },
+  {
+   "a": "S",
+   "b": "N",
+   "label": "你注意什麼",
+   "na": "實感 S",
+   "nb": "直覺 N",
+   "da": "相信親眼所見的具體事實與細節",
+   "db": "著迷於事物背後的意義與可能性"
+  },
+  {
+   "a": "T",
+   "b": "F",
+   "label": "你如何決定",
+   "na": "思考 T",
+   "nb": "情感 F",
+   "da": "以道理、公平與一致的原則做判斷",
+   "db": "以人的感受、關係與心意做判斷"
+  },
+  {
+   "a": "J",
+   "b": "P",
+   "label": "你如何安排",
+   "na": "判斷 J",
+   "nb": "感知 P",
+   "da": "喜歡事先計畫，事情有個結論才安心",
+   "db": "喜歡保持彈性，邊走邊看"
+  }
+ ],
+ "ending": {
+  "chap": "尾聲・鏡湖的倒影",
+  "text": "白鹿帶你來到月光下的鏡湖。你低頭一看，湖面上的倒影不是你，而是一隻動物，正對著你眨眼睛。白鹿說：「這是你的森林本命。它一直都在你心裡。」"
+ },
+ "personas": {
+  "ISTJ": {
+   "name": "長鬃山羊",
+   "title": "守徑者",
+   "keywords": "可靠、務實、重承諾",
+   "line": "你總走在最穩的山徑上，大家跟著你就不會迷路。",
+   "extra": {
+    "title": "認識真正的長鬃山羊",
+    "text": "台灣特有種，住在中高海拔的陡峭岩壁，能在險峻山壁間穩穩行走。"
+   },
+   "art": "<svg class=\"art reveal-art\" viewBox=\"0 0 320 210\" role=\"img\" aria-label=\"鏡湖倒影：長鬃山羊\"><rect width=\"320\" height=\"210\" fill=\"#C9D6C0\" opacity=\".5\" filter=\"url(#fo-wash)\"/><circle cx=\"250\" cy=\"40\" r=\"16\" fill=\"#F7EBC6\" filter=\"url(#fo-wash)\"/><path fill=\"#55703F\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M30 34c20.8 0 32 17.6 27.200000000000003 36.800000000000004c11.200000000000001 6.4 8 27.200000000000003 -11.200000000000001 28.8h-33.6c-19.200000000000003-2-22.400000000000002-22.400000000000002-11.200000000000001-28.8c-4.800000000000001-19.200000000000003 6.4-36.800000000000004 28.8-36.800000000000004z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M30 90v-24M30 78.8l-6.4-6.4M30 74l7.2-7.2\"/></g><path fill=\"#6F8A5B\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M290 37c18.2 0 28 15.399999999999999 23.799999999999997 32.199999999999996c9.799999999999999 5.6 7 23.799999999999997 -9.799999999999999 25.2h-29.4c-16.799999999999997-2-19.599999999999998-19.599999999999998-9.799999999999999-25.2c-4.199999999999999-16.799999999999997 5.6-32.199999999999996 25.2-32.199999999999996z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M290 86v-21M290 76.2l-5.6-5.6M290 72l6.3-6.3\"/></g><path fill=\"#B9C9A5\" opacity=\"0.7\" filter=\"url(#fo-wash)\" d=\"M0 92q80-14 160 0t160 0v8H0z\"/><path fill=\"#8DB0A6\" opacity=\"0.75\" filter=\"url(#fo-wash)\" d=\"M0 98h320v112H0z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M30 112q14-3 28 0M250 120q20-4 40 0M80 190q20-4 40 0M220 196q16-3 32 0\"/></g><ellipse class=\"ripple\" cx=\"160\" cy=\"150\" rx=\"110\" ry=\"18\" fill=\"none\" stroke=\"#FAF6EC\" stroke-width=\"1.6\"/><ellipse class=\"ripple\" cx=\"160\" cy=\"150\" rx=\"70\" ry=\"11\" fill=\"none\" stroke=\"#FAF6EC\" stroke-width=\"1.4\" style=\"animation-delay:.7s\"/><g class=\"name\"><ellipse cx=\"160\" cy=\"150\" rx=\"88\" ry=\"32\" fill=\"#FAF6EC\" opacity=\".55\" filter=\"url(#fo-wash)\"/><text x=\"160\" y=\"160\" text-anchor=\"middle\" font-family=\"LXGW WenKai TC, Kaiti TC, serif\" font-weight=\"700\" font-size=\"32\" fill=\"#55703F\">長鬃山羊</text></g><circle cx=\"60\" cy=\"130\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"60\" cy=\"130\" r=\"1.8\" fill=\"#E2B65A\"/><circle cx=\"270\" cy=\"160\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"270\" cy=\"160\" r=\"1.8\" fill=\"#E2B65A\"/><circle cx=\"110\" cy=\"190\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"110\" cy=\"190\" r=\"1.8\" fill=\"#E2B65A\"/></svg>"
+  },
+  "ISFJ": {
+   "name": "穿山甲",
+   "title": "溫柔守護者",
+   "keywords": "細心、體貼、默默付出",
+   "line": "遇到風雨時，你總把重要的人護在懷裡。",
+   "extra": {
+    "title": "認識真正的穿山甲",
+    "text": "遇到危險會把身體捲成一顆球，用鱗片保護柔軟的肚子；最愛吃螞蟻和白蟻。"
+   },
+   "art": "<svg class=\"art reveal-art\" viewBox=\"0 0 320 210\" role=\"img\" aria-label=\"鏡湖倒影：穿山甲\"><rect width=\"320\" height=\"210\" fill=\"#C9D6C0\" opacity=\".5\" filter=\"url(#fo-wash)\"/><circle cx=\"250\" cy=\"40\" r=\"16\" fill=\"#F7EBC6\" filter=\"url(#fo-wash)\"/><path fill=\"#55703F\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M30 34c20.8 0 32 17.6 27.200000000000003 36.800000000000004c11.200000000000001 6.4 8 27.200000000000003 -11.200000000000001 28.8h-33.6c-19.200000000000003-2-22.400000000000002-22.400000000000002-11.200000000000001-28.8c-4.800000000000001-19.200000000000003 6.4-36.800000000000004 28.8-36.800000000000004z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M30 90v-24M30 78.8l-6.4-6.4M30 74l7.2-7.2\"/></g><path fill=\"#6F8A5B\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M290 37c18.2 0 28 15.399999999999999 23.799999999999997 32.199999999999996c9.799999999999999 5.6 7 23.799999999999997 -9.799999999999999 25.2h-29.4c-16.799999999999997-2-19.599999999999998-19.599999999999998-9.799999999999999-25.2c-4.199999999999999-16.799999999999997 5.6-32.199999999999996 25.2-32.199999999999996z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M290 86v-21M290 76.2l-5.6-5.6M290 72l6.3-6.3\"/></g><path fill=\"#B9C9A5\" opacity=\"0.7\" filter=\"url(#fo-wash)\" d=\"M0 92q80-14 160 0t160 0v8H0z\"/><path fill=\"#8DB0A6\" opacity=\"0.75\" filter=\"url(#fo-wash)\" d=\"M0 98h320v112H0z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M30 112q14-3 28 0M250 120q20-4 40 0M80 190q20-4 40 0M220 196q16-3 32 0\"/></g><ellipse class=\"ripple\" cx=\"160\" cy=\"150\" rx=\"110\" ry=\"18\" fill=\"none\" stroke=\"#FAF6EC\" stroke-width=\"1.6\"/><ellipse class=\"ripple\" cx=\"160\" cy=\"150\" rx=\"70\" ry=\"11\" fill=\"none\" stroke=\"#FAF6EC\" stroke-width=\"1.4\" style=\"animation-delay:.7s\"/><g class=\"name\"><ellipse cx=\"160\" cy=\"150\" rx=\"70\" ry=\"32\" fill=\"#FAF6EC\" opacity=\".55\" filter=\"url(#fo-wash)\"/><text x=\"160\" y=\"160\" text-anchor=\"middle\" font-family=\"LXGW WenKai TC, Kaiti TC, serif\" font-weight=\"700\" font-size=\"32\" fill=\"#55703F\">穿山甲</text></g><circle cx=\"60\" cy=\"130\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"60\" cy=\"130\" r=\"1.8\" fill=\"#E2B65A\"/><circle cx=\"270\" cy=\"160\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"270\" cy=\"160\" r=\"1.8\" fill=\"#E2B65A\"/><circle cx=\"110\" cy=\"190\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"110\" cy=\"190\" r=\"1.8\" fill=\"#E2B65A\"/></svg>"
+  },
+  "INFJ": {
+   "name": "領角鴞",
+   "title": "夜讀者",
+   "keywords": "洞察、理想、深思",
+   "line": "夜裡你看得見別人看不見的事，靜靜為森林指路。",
+   "extra": {
+    "title": "認識真正的領角鴞",
+    "text": "夜行性的小型貓頭鷹，耳邊有一對羽角，有時在城市公園裡也找得到牠。"
+   },
+   "art": "<svg class=\"art reveal-art\" viewBox=\"0 0 320 210\" role=\"img\" aria-label=\"鏡湖倒影：領角鴞\"><rect width=\"320\" height=\"210\" fill=\"#C9D6C0\" opacity=\".5\" filter=\"url(#fo-wash)\"/><circle cx=\"250\" cy=\"40\" r=\"16\" fill=\"#F7EBC6\" filter=\"url(#fo-wash)\"/><path fill=\"#55703F\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M30 34c20.8 0 32 17.6 27.200000000000003 36.800000000000004c11.200000000000001 6.4 8 27.200000000000003 -11.200000000000001 28.8h-33.6c-19.200000000000003-2-22.400000000000002-22.400000000000002-11.200000000000001-28.8c-4.800000000000001-19.200000000000003 6.4-36.800000000000004 28.8-36.800000000000004z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M30 90v-24M30 78.8l-6.4-6.4M30 74l7.2-7.2\"/></g><path fill=\"#6F8A5B\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M290 37c18.2 0 28 15.399999999999999 23.799999999999997 32.199999999999996c9.799999999999999 5.6 7 23.799999999999997 -9.799999999999999 25.2h-29.4c-16.799999999999997-2-19.599999999999998-19.599999999999998-9.799999999999999-25.2c-4.199999999999999-16.799999999999997 5.6-32.199999999999996 25.2-32.199999999999996z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M290 86v-21M290 76.2l-5.6-5.6M290 72l6.3-6.3\"/></g><path fill=\"#B9C9A5\" opacity=\"0.7\" filter=\"url(#fo-wash)\" d=\"M0 92q80-14 160 0t160 0v8H0z\"/><path fill=\"#8DB0A6\" opacity=\"0.75\" filter=\"url(#fo-wash)\" d=\"M0 98h320v112H0z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M30 112q14-3 28 0M250 120q20-4 40 0M80 190q20-4 40 0M220 196q16-3 32 0\"/></g><ellipse class=\"ripple\" cx=\"160\" cy=\"150\" rx=\"110\" ry=\"18\" fill=\"none\" stroke=\"#FAF6EC\" stroke-width=\"1.6\"/><ellipse class=\"ripple\" cx=\"160\" cy=\"150\" rx=\"70\" ry=\"11\" fill=\"none\" stroke=\"#FAF6EC\" stroke-width=\"1.4\" style=\"animation-delay:.7s\"/><g class=\"name\"><ellipse cx=\"160\" cy=\"150\" rx=\"70\" ry=\"32\" fill=\"#FAF6EC\" opacity=\".55\" filter=\"url(#fo-wash)\"/><text x=\"160\" y=\"160\" text-anchor=\"middle\" font-family=\"LXGW WenKai TC, Kaiti TC, serif\" font-weight=\"700\" font-size=\"32\" fill=\"#55703F\">領角鴞</text></g><circle cx=\"60\" cy=\"130\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"60\" cy=\"130\" r=\"1.8\" fill=\"#E2B65A\"/><circle cx=\"270\" cy=\"160\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"270\" cy=\"160\" r=\"1.8\" fill=\"#E2B65A\"/><circle cx=\"110\" cy=\"190\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"110\" cy=\"190\" r=\"1.8\" fill=\"#E2B65A\"/></svg>"
+  },
+  "INTJ": {
+   "name": "大冠鷲",
+   "title": "遠望者",
+   "keywords": "遠見、獨立、重系統",
+   "line": "你在高空盤旋，整座森林的全貌都在你眼裡。",
+   "extra": {
+    "title": "認識真正的大冠鷲",
+    "text": "常在山區上空乘著熱氣流盤旋，邊飛邊發出響亮叫聲，愛吃蛇。"
+   },
+   "art": "<svg class=\"art reveal-art\" viewBox=\"0 0 320 210\" role=\"img\" aria-label=\"鏡湖倒影：大冠鷲\"><rect width=\"320\" height=\"210\" fill=\"#C9D6C0\" opacity=\".5\" filter=\"url(#fo-wash)\"/><circle cx=\"250\" cy=\"40\" r=\"16\" fill=\"#F7EBC6\" filter=\"url(#fo-wash)\"/><path fill=\"#55703F\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M30 34c20.8 0 32 17.6 27.200000000000003 36.800000000000004c11.200000000000001 6.4 8 27.200000000000003 -11.200000000000001 28.8h-33.6c-19.200000000000003-2-22.400000000000002-22.400000000000002-11.200000000000001-28.8c-4.800000000000001-19.200000000000003 6.4-36.800000000000004 28.8-36.800000000000004z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M30 90v-24M30 78.8l-6.4-6.4M30 74l7.2-7.2\"/></g><path fill=\"#6F8A5B\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M290 37c18.2 0 28 15.399999999999999 23.799999999999997 32.199999999999996c9.799999999999999 5.6 7 23.799999999999997 -9.799999999999999 25.2h-29.4c-16.799999999999997-2-19.599999999999998-19.599999999999998-9.799999999999999-25.2c-4.199999999999999-16.799999999999997 5.6-32.199999999999996 25.2-32.199999999999996z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M290 86v-21M290 76.2l-5.6-5.6M290 72l6.3-6.3\"/></g><path fill=\"#B9C9A5\" opacity=\"0.7\" filter=\"url(#fo-wash)\" d=\"M0 92q80-14 160 0t160 0v8H0z\"/><path fill=\"#8DB0A6\" opacity=\"0.75\" filter=\"url(#fo-wash)\" d=\"M0 98h320v112H0z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M30 112q14-3 28 0M250 120q20-4 40 0M80 190q20-4 40 0M220 196q16-3 32 0\"/></g><ellipse class=\"ripple\" cx=\"160\" cy=\"150\" rx=\"110\" ry=\"18\" fill=\"none\" stroke=\"#FAF6EC\" stroke-width=\"1.6\"/><ellipse class=\"ripple\" cx=\"160\" cy=\"150\" rx=\"70\" ry=\"11\" fill=\"none\" stroke=\"#FAF6EC\" stroke-width=\"1.4\" style=\"animation-delay:.7s\"/><g class=\"name\"><ellipse cx=\"160\" cy=\"150\" rx=\"70\" ry=\"32\" fill=\"#FAF6EC\" opacity=\".55\" filter=\"url(#fo-wash)\"/><text x=\"160\" y=\"160\" text-anchor=\"middle\" font-family=\"LXGW WenKai TC, Kaiti TC, serif\" font-weight=\"700\" font-size=\"32\" fill=\"#55703F\">大冠鷲</text></g><circle cx=\"60\" cy=\"130\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"60\" cy=\"130\" r=\"1.8\" fill=\"#E2B65A\"/><circle cx=\"270\" cy=\"160\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"270\" cy=\"160\" r=\"1.8\" fill=\"#E2B65A\"/><circle cx=\"110\" cy=\"190\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"110\" cy=\"190\" r=\"1.8\" fill=\"#E2B65A\"/></svg>"
+  },
+  "ISTP": {
+   "name": "石虎",
+   "title": "巧手獨行者",
+   "keywords": "冷靜、靈巧、動手能力強",
+   "line": "斷掉的木橋，是你不聲不響修好的。",
+   "extra": {
+    "title": "認識真正的石虎",
+    "text": "台灣僅存的原生野生貓科動物，額頭有兩條白色縱紋，是需要大家一起守護的瀕危物種。"
+   },
+   "art": "<svg class=\"art reveal-art\" viewBox=\"0 0 320 210\" role=\"img\" aria-label=\"鏡湖倒影：石虎\"><rect width=\"320\" height=\"210\" fill=\"#C9D6C0\" opacity=\".5\" filter=\"url(#fo-wash)\"/><circle cx=\"250\" cy=\"40\" r=\"16\" fill=\"#F7EBC6\" filter=\"url(#fo-wash)\"/><path fill=\"#55703F\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M30 34c20.8 0 32 17.6 27.200000000000003 36.800000000000004c11.200000000000001 6.4 8 27.200000000000003 -11.200000000000001 28.8h-33.6c-19.200000000000003-2-22.400000000000002-22.400000000000002-11.200000000000001-28.8c-4.800000000000001-19.200000000000003 6.4-36.800000000000004 28.8-36.800000000000004z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M30 90v-24M30 78.8l-6.4-6.4M30 74l7.2-7.2\"/></g><path fill=\"#6F8A5B\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M290 37c18.2 0 28 15.399999999999999 23.799999999999997 32.199999999999996c9.799999999999999 5.6 7 23.799999999999997 -9.799999999999999 25.2h-29.4c-16.799999999999997-2-19.599999999999998-19.599999999999998-9.799999999999999-25.2c-4.199999999999999-16.799999999999997 5.6-32.199999999999996 25.2-32.199999999999996z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M290 86v-21M290 76.2l-5.6-5.6M290 72l6.3-6.3\"/></g><path fill=\"#B9C9A5\" opacity=\"0.7\" filter=\"url(#fo-wash)\" d=\"M0 92q80-14 160 0t160 0v8H0z\"/><path fill=\"#8DB0A6\" opacity=\"0.75\" filter=\"url(#fo-wash)\" d=\"M0 98h320v112H0z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M30 112q14-3 28 0M250 120q20-4 40 0M80 190q20-4 40 0M220 196q16-3 32 0\"/></g><ellipse class=\"ripple\" cx=\"160\" cy=\"150\" rx=\"110\" ry=\"18\" fill=\"none\" stroke=\"#FAF6EC\" stroke-width=\"1.6\"/><ellipse class=\"ripple\" cx=\"160\" cy=\"150\" rx=\"70\" ry=\"11\" fill=\"none\" stroke=\"#FAF6EC\" stroke-width=\"1.4\" style=\"animation-delay:.7s\"/><g class=\"name\"><ellipse cx=\"160\" cy=\"150\" rx=\"70\" ry=\"32\" fill=\"#FAF6EC\" opacity=\".55\" filter=\"url(#fo-wash)\"/><text x=\"160\" y=\"160\" text-anchor=\"middle\" font-family=\"LXGW WenKai TC, Kaiti TC, serif\" font-weight=\"700\" font-size=\"32\" fill=\"#55703F\">石虎</text></g><circle cx=\"60\" cy=\"130\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"60\" cy=\"130\" r=\"1.8\" fill=\"#E2B65A\"/><circle cx=\"270\" cy=\"160\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"270\" cy=\"160\" r=\"1.8\" fill=\"#E2B65A\"/><circle cx=\"110\" cy=\"190\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"110\" cy=\"190\" r=\"1.8\" fill=\"#E2B65A\"/></svg>"
+  },
+  "ISFP": {
+   "name": "莫氏樹蛙",
+   "title": "森林畫家",
+   "keywords": "溫柔、敏銳、重美感",
+   "line": "你把雨後的每一片葉子，都看成一幅畫。",
+   "extra": {
+    "title": "認識真正的莫氏樹蛙",
+    "text": "台灣特有種，翠綠的身體藏著橘紅色的腹側與大腿內側，像偷偷藏起來的顏料。"
+   },
+   "art": "<svg class=\"art reveal-art\" viewBox=\"0 0 320 210\" role=\"img\" aria-label=\"鏡湖倒影：莫氏樹蛙\"><rect width=\"320\" height=\"210\" fill=\"#C9D6C0\" opacity=\".5\" filter=\"url(#fo-wash)\"/><circle cx=\"250\" cy=\"40\" r=\"16\" fill=\"#F7EBC6\" filter=\"url(#fo-wash)\"/><path fill=\"#55703F\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M30 34c20.8 0 32 17.6 27.200000000000003 36.800000000000004c11.200000000000001 6.4 8 27.200000000000003 -11.200000000000001 28.8h-33.6c-19.200000000000003-2-22.400000000000002-22.400000000000002-11.200000000000001-28.8c-4.800000000000001-19.200000000000003 6.4-36.800000000000004 28.8-36.800000000000004z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M30 90v-24M30 78.8l-6.4-6.4M30 74l7.2-7.2\"/></g><path fill=\"#6F8A5B\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M290 37c18.2 0 28 15.399999999999999 23.799999999999997 32.199999999999996c9.799999999999999 5.6 7 23.799999999999997 -9.799999999999999 25.2h-29.4c-16.799999999999997-2-19.599999999999998-19.599999999999998-9.799999999999999-25.2c-4.199999999999999-16.799999999999997 5.6-32.199999999999996 25.2-32.199999999999996z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M290 86v-21M290 76.2l-5.6-5.6M290 72l6.3-6.3\"/></g><path fill=\"#B9C9A5\" opacity=\"0.7\" filter=\"url(#fo-wash)\" d=\"M0 92q80-14 160 0t160 0v8H0z\"/><path fill=\"#8DB0A6\" opacity=\"0.75\" filter=\"url(#fo-wash)\" d=\"M0 98h320v112H0z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M30 112q14-3 28 0M250 120q20-4 40 0M80 190q20-4 40 0M220 196q16-3 32 0\"/></g><ellipse class=\"ripple\" cx=\"160\" cy=\"150\" rx=\"110\" ry=\"18\" fill=\"none\" stroke=\"#FAF6EC\" stroke-width=\"1.6\"/><ellipse class=\"ripple\" cx=\"160\" cy=\"150\" rx=\"70\" ry=\"11\" fill=\"none\" stroke=\"#FAF6EC\" stroke-width=\"1.4\" style=\"animation-delay:.7s\"/><g class=\"name\"><ellipse cx=\"160\" cy=\"150\" rx=\"88\" ry=\"32\" fill=\"#FAF6EC\" opacity=\".55\" filter=\"url(#fo-wash)\"/><text x=\"160\" y=\"160\" text-anchor=\"middle\" font-family=\"LXGW WenKai TC, Kaiti TC, serif\" font-weight=\"700\" font-size=\"32\" fill=\"#55703F\">莫氏樹蛙</text></g><circle cx=\"60\" cy=\"130\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"60\" cy=\"130\" r=\"1.8\" fill=\"#E2B65A\"/><circle cx=\"270\" cy=\"160\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"270\" cy=\"160\" r=\"1.8\" fill=\"#E2B65A\"/><circle cx=\"110\" cy=\"190\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"110\" cy=\"190\" r=\"1.8\" fill=\"#E2B65A\"/></svg>"
+  },
+  "INFP": {
+   "name": "螢火蟲",
+   "title": "微光詩人",
+   "keywords": "浪漫、真誠、重價值",
+   "line": "你的光不大，卻剛好照亮了別人心裡的角落。",
+   "extra": {
+    "title": "認識真正的螢火蟲",
+    "text": "台灣有六十多種螢火蟲，牠們用一閃一閃的光彼此說話。"
+   },
+   "art": "<svg class=\"art reveal-art\" viewBox=\"0 0 320 210\" role=\"img\" aria-label=\"鏡湖倒影：螢火蟲\"><rect width=\"320\" height=\"210\" fill=\"#C9D6C0\" opacity=\".5\" filter=\"url(#fo-wash)\"/><circle cx=\"250\" cy=\"40\" r=\"16\" fill=\"#F7EBC6\" filter=\"url(#fo-wash)\"/><path fill=\"#55703F\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M30 34c20.8 0 32 17.6 27.200000000000003 36.800000000000004c11.200000000000001 6.4 8 27.200000000000003 -11.200000000000001 28.8h-33.6c-19.200000000000003-2-22.400000000000002-22.400000000000002-11.200000000000001-28.8c-4.800000000000001-19.200000000000003 6.4-36.800000000000004 28.8-36.800000000000004z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M30 90v-24M30 78.8l-6.4-6.4M30 74l7.2-7.2\"/></g><path fill=\"#6F8A5B\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M290 37c18.2 0 28 15.399999999999999 23.799999999999997 32.199999999999996c9.799999999999999 5.6 7 23.799999999999997 -9.799999999999999 25.2h-29.4c-16.799999999999997-2-19.599999999999998-19.599999999999998-9.799999999999999-25.2c-4.199999999999999-16.799999999999997 5.6-32.199999999999996 25.2-32.199999999999996z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M290 86v-21M290 76.2l-5.6-5.6M290 72l6.3-6.3\"/></g><path fill=\"#B9C9A5\" opacity=\"0.7\" filter=\"url(#fo-wash)\" d=\"M0 92q80-14 160 0t160 0v8H0z\"/><path fill=\"#8DB0A6\" opacity=\"0.75\" filter=\"url(#fo-wash)\" d=\"M0 98h320v112H0z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M30 112q14-3 28 0M250 120q20-4 40 0M80 190q20-4 40 0M220 196q16-3 32 0\"/></g><ellipse class=\"ripple\" cx=\"160\" cy=\"150\" rx=\"110\" ry=\"18\" fill=\"none\" stroke=\"#FAF6EC\" stroke-width=\"1.6\"/><ellipse class=\"ripple\" cx=\"160\" cy=\"150\" rx=\"70\" ry=\"11\" fill=\"none\" stroke=\"#FAF6EC\" stroke-width=\"1.4\" style=\"animation-delay:.7s\"/><g class=\"name\"><ellipse cx=\"160\" cy=\"150\" rx=\"70\" ry=\"32\" fill=\"#FAF6EC\" opacity=\".55\" filter=\"url(#fo-wash)\"/><text x=\"160\" y=\"160\" text-anchor=\"middle\" font-family=\"LXGW WenKai TC, Kaiti TC, serif\" font-weight=\"700\" font-size=\"32\" fill=\"#55703F\">螢火蟲</text></g><circle cx=\"60\" cy=\"130\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"60\" cy=\"130\" r=\"1.8\" fill=\"#E2B65A\"/><circle cx=\"270\" cy=\"160\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"270\" cy=\"160\" r=\"1.8\" fill=\"#E2B65A\"/><circle cx=\"110\" cy=\"190\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"110\" cy=\"190\" r=\"1.8\" fill=\"#E2B65A\"/></svg>"
+  },
+  "INTP": {
+   "name": "大赤鼯鼠",
+   "title": "夜空解謎者",
+   "keywords": "好奇、邏輯、愛分析",
+   "line": "藤蔓門上的足跡規則，只有你看懂了。",
+   "extra": {
+    "title": "認識真正的大赤鼯鼠",
+    "text": "夜行性動物，張開身體兩側的飛膜，就能在樹與樹之間滑翔。"
+   },
+   "art": "<svg class=\"art reveal-art\" viewBox=\"0 0 320 210\" role=\"img\" aria-label=\"鏡湖倒影：大赤鼯鼠\"><rect width=\"320\" height=\"210\" fill=\"#C9D6C0\" opacity=\".5\" filter=\"url(#fo-wash)\"/><circle cx=\"250\" cy=\"40\" r=\"16\" fill=\"#F7EBC6\" filter=\"url(#fo-wash)\"/><path fill=\"#55703F\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M30 34c20.8 0 32 17.6 27.200000000000003 36.800000000000004c11.200000000000001 6.4 8 27.200000000000003 -11.200000000000001 28.8h-33.6c-19.200000000000003-2-22.400000000000002-22.400000000000002-11.200000000000001-28.8c-4.800000000000001-19.200000000000003 6.4-36.800000000000004 28.8-36.800000000000004z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M30 90v-24M30 78.8l-6.4-6.4M30 74l7.2-7.2\"/></g><path fill=\"#6F8A5B\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M290 37c18.2 0 28 15.399999999999999 23.799999999999997 32.199999999999996c9.799999999999999 5.6 7 23.799999999999997 -9.799999999999999 25.2h-29.4c-16.799999999999997-2-19.599999999999998-19.599999999999998-9.799999999999999-25.2c-4.199999999999999-16.799999999999997 5.6-32.199999999999996 25.2-32.199999999999996z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M290 86v-21M290 76.2l-5.6-5.6M290 72l6.3-6.3\"/></g><path fill=\"#B9C9A5\" opacity=\"0.7\" filter=\"url(#fo-wash)\" d=\"M0 92q80-14 160 0t160 0v8H0z\"/><path fill=\"#8DB0A6\" opacity=\"0.75\" filter=\"url(#fo-wash)\" d=\"M0 98h320v112H0z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M30 112q14-3 28 0M250 120q20-4 40 0M80 190q20-4 40 0M220 196q16-3 32 0\"/></g><ellipse class=\"ripple\" cx=\"160\" cy=\"150\" rx=\"110\" ry=\"18\" fill=\"none\" stroke=\"#FAF6EC\" stroke-width=\"1.6\"/><ellipse class=\"ripple\" cx=\"160\" cy=\"150\" rx=\"70\" ry=\"11\" fill=\"none\" stroke=\"#FAF6EC\" stroke-width=\"1.4\" style=\"animation-delay:.7s\"/><g class=\"name\"><ellipse cx=\"160\" cy=\"150\" rx=\"88\" ry=\"32\" fill=\"#FAF6EC\" opacity=\".55\" filter=\"url(#fo-wash)\"/><text x=\"160\" y=\"160\" text-anchor=\"middle\" font-family=\"LXGW WenKai TC, Kaiti TC, serif\" font-weight=\"700\" font-size=\"32\" fill=\"#55703F\">大赤鼯鼠</text></g><circle cx=\"60\" cy=\"130\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"60\" cy=\"130\" r=\"1.8\" fill=\"#E2B65A\"/><circle cx=\"270\" cy=\"160\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"270\" cy=\"160\" r=\"1.8\" fill=\"#E2B65A\"/><circle cx=\"110\" cy=\"190\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"110\" cy=\"190\" r=\"1.8\" fill=\"#E2B65A\"/></svg>"
+  },
+  "ESTP": {
+   "name": "臺灣獼猴",
+   "title": "跳躍冒險家",
+   "keywords": "果斷、行動派、愛挑戰",
+   "line": "哪裡有新路，你就第一個跳過去。",
+   "extra": {
+    "title": "認識真正的臺灣獼猴",
+    "text": "台灣唯一的原生猴類，成群生活，身手敏捷。"
+   },
+   "art": "<svg class=\"art reveal-art\" viewBox=\"0 0 320 210\" role=\"img\" aria-label=\"鏡湖倒影：臺灣獼猴\"><rect width=\"320\" height=\"210\" fill=\"#C9D6C0\" opacity=\".5\" filter=\"url(#fo-wash)\"/><circle cx=\"250\" cy=\"40\" r=\"16\" fill=\"#F7EBC6\" filter=\"url(#fo-wash)\"/><path fill=\"#55703F\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M30 34c20.8 0 32 17.6 27.200000000000003 36.800000000000004c11.200000000000001 6.4 8 27.200000000000003 -11.200000000000001 28.8h-33.6c-19.200000000000003-2-22.400000000000002-22.400000000000002-11.200000000000001-28.8c-4.800000000000001-19.200000000000003 6.4-36.800000000000004 28.8-36.800000000000004z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M30 90v-24M30 78.8l-6.4-6.4M30 74l7.2-7.2\"/></g><path fill=\"#6F8A5B\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M290 37c18.2 0 28 15.399999999999999 23.799999999999997 32.199999999999996c9.799999999999999 5.6 7 23.799999999999997 -9.799999999999999 25.2h-29.4c-16.799999999999997-2-19.599999999999998-19.599999999999998-9.799999999999999-25.2c-4.199999999999999-16.799999999999997 5.6-32.199999999999996 25.2-32.199999999999996z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M290 86v-21M290 76.2l-5.6-5.6M290 72l6.3-6.3\"/></g><path fill=\"#B9C9A5\" opacity=\"0.7\" filter=\"url(#fo-wash)\" d=\"M0 92q80-14 160 0t160 0v8H0z\"/><path fill=\"#8DB0A6\" opacity=\"0.75\" filter=\"url(#fo-wash)\" d=\"M0 98h320v112H0z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M30 112q14-3 28 0M250 120q20-4 40 0M80 190q20-4 40 0M220 196q16-3 32 0\"/></g><ellipse class=\"ripple\" cx=\"160\" cy=\"150\" rx=\"110\" ry=\"18\" fill=\"none\" stroke=\"#FAF6EC\" stroke-width=\"1.6\"/><ellipse class=\"ripple\" cx=\"160\" cy=\"150\" rx=\"70\" ry=\"11\" fill=\"none\" stroke=\"#FAF6EC\" stroke-width=\"1.4\" style=\"animation-delay:.7s\"/><g class=\"name\"><ellipse cx=\"160\" cy=\"150\" rx=\"88\" ry=\"32\" fill=\"#FAF6EC\" opacity=\".55\" filter=\"url(#fo-wash)\"/><text x=\"160\" y=\"160\" text-anchor=\"middle\" font-family=\"LXGW WenKai TC, Kaiti TC, serif\" font-weight=\"700\" font-size=\"32\" fill=\"#55703F\">臺灣獼猴</text></g><circle cx=\"60\" cy=\"130\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"60\" cy=\"130\" r=\"1.8\" fill=\"#E2B65A\"/><circle cx=\"270\" cy=\"160\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"270\" cy=\"160\" r=\"1.8\" fill=\"#E2B65A\"/><circle cx=\"110\" cy=\"190\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"110\" cy=\"190\" r=\"1.8\" fill=\"#E2B65A\"/></svg>"
+  },
+  "ESFP": {
+   "name": "五色鳥",
+   "title": "林間表演者",
+   "keywords": "熱情、活潑、享受當下",
+   "line": "你的歌聲一響，整片樹林都熱鬧起來。",
+   "extra": {
+    "title": "認識真正的五色鳥",
+    "text": "台灣特有種，羽色鮮豔，叫聲像在敲木魚，會在枯樹幹上啄洞築巢。"
+   },
+   "art": "<svg class=\"art reveal-art\" viewBox=\"0 0 320 210\" role=\"img\" aria-label=\"鏡湖倒影：五色鳥\"><rect width=\"320\" height=\"210\" fill=\"#C9D6C0\" opacity=\".5\" filter=\"url(#fo-wash)\"/><circle cx=\"250\" cy=\"40\" r=\"16\" fill=\"#F7EBC6\" filter=\"url(#fo-wash)\"/><path fill=\"#55703F\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M30 34c20.8 0 32 17.6 27.200000000000003 36.800000000000004c11.200000000000001 6.4 8 27.200000000000003 -11.200000000000001 28.8h-33.6c-19.200000000000003-2-22.400000000000002-22.400000000000002-11.200000000000001-28.8c-4.800000000000001-19.200000000000003 6.4-36.800000000000004 28.8-36.800000000000004z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M30 90v-24M30 78.8l-6.4-6.4M30 74l7.2-7.2\"/></g><path fill=\"#6F8A5B\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M290 37c18.2 0 28 15.399999999999999 23.799999999999997 32.199999999999996c9.799999999999999 5.6 7 23.799999999999997 -9.799999999999999 25.2h-29.4c-16.799999999999997-2-19.599999999999998-19.599999999999998-9.799999999999999-25.2c-4.199999999999999-16.799999999999997 5.6-32.199999999999996 25.2-32.199999999999996z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M290 86v-21M290 76.2l-5.6-5.6M290 72l6.3-6.3\"/></g><path fill=\"#B9C9A5\" opacity=\"0.7\" filter=\"url(#fo-wash)\" d=\"M0 92q80-14 160 0t160 0v8H0z\"/><path fill=\"#8DB0A6\" opacity=\"0.75\" filter=\"url(#fo-wash)\" d=\"M0 98h320v112H0z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M30 112q14-3 28 0M250 120q20-4 40 0M80 190q20-4 40 0M220 196q16-3 32 0\"/></g><ellipse class=\"ripple\" cx=\"160\" cy=\"150\" rx=\"110\" ry=\"18\" fill=\"none\" stroke=\"#FAF6EC\" stroke-width=\"1.6\"/><ellipse class=\"ripple\" cx=\"160\" cy=\"150\" rx=\"70\" ry=\"11\" fill=\"none\" stroke=\"#FAF6EC\" stroke-width=\"1.4\" style=\"animation-delay:.7s\"/><g class=\"name\"><ellipse cx=\"160\" cy=\"150\" rx=\"70\" ry=\"32\" fill=\"#FAF6EC\" opacity=\".55\" filter=\"url(#fo-wash)\"/><text x=\"160\" y=\"160\" text-anchor=\"middle\" font-family=\"LXGW WenKai TC, Kaiti TC, serif\" font-weight=\"700\" font-size=\"32\" fill=\"#55703F\">五色鳥</text></g><circle cx=\"60\" cy=\"130\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"60\" cy=\"130\" r=\"1.8\" fill=\"#E2B65A\"/><circle cx=\"270\" cy=\"160\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"270\" cy=\"160\" r=\"1.8\" fill=\"#E2B65A\"/><circle cx=\"110\" cy=\"190\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"110\" cy=\"190\" r=\"1.8\" fill=\"#E2B65A\"/></svg>"
+  },
+  "ENFP": {
+   "name": "赤腹松鼠",
+   "title": "種子夢想家",
+   "keywords": "熱忱、創意、愛可能性",
+   "line": "你到處埋下的種子，長成了一片新森林。",
+   "extra": {
+    "title": "認識真正的赤腹松鼠",
+    "text": "習慣把果實藏起來當存糧，沒吃完的種子就可能長成新的樹。"
+   },
+   "art": "<svg class=\"art reveal-art\" viewBox=\"0 0 320 210\" role=\"img\" aria-label=\"鏡湖倒影：赤腹松鼠\"><rect width=\"320\" height=\"210\" fill=\"#C9D6C0\" opacity=\".5\" filter=\"url(#fo-wash)\"/><circle cx=\"250\" cy=\"40\" r=\"16\" fill=\"#F7EBC6\" filter=\"url(#fo-wash)\"/><path fill=\"#55703F\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M30 34c20.8 0 32 17.6 27.200000000000003 36.800000000000004c11.200000000000001 6.4 8 27.200000000000003 -11.200000000000001 28.8h-33.6c-19.200000000000003-2-22.400000000000002-22.400000000000002-11.200000000000001-28.8c-4.800000000000001-19.200000000000003 6.4-36.800000000000004 28.8-36.800000000000004z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M30 90v-24M30 78.8l-6.4-6.4M30 74l7.2-7.2\"/></g><path fill=\"#6F8A5B\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M290 37c18.2 0 28 15.399999999999999 23.799999999999997 32.199999999999996c9.799999999999999 5.6 7 23.799999999999997 -9.799999999999999 25.2h-29.4c-16.799999999999997-2-19.599999999999998-19.599999999999998-9.799999999999999-25.2c-4.199999999999999-16.799999999999997 5.6-32.199999999999996 25.2-32.199999999999996z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M290 86v-21M290 76.2l-5.6-5.6M290 72l6.3-6.3\"/></g><path fill=\"#B9C9A5\" opacity=\"0.7\" filter=\"url(#fo-wash)\" d=\"M0 92q80-14 160 0t160 0v8H0z\"/><path fill=\"#8DB0A6\" opacity=\"0.75\" filter=\"url(#fo-wash)\" d=\"M0 98h320v112H0z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M30 112q14-3 28 0M250 120q20-4 40 0M80 190q20-4 40 0M220 196q16-3 32 0\"/></g><ellipse class=\"ripple\" cx=\"160\" cy=\"150\" rx=\"110\" ry=\"18\" fill=\"none\" stroke=\"#FAF6EC\" stroke-width=\"1.6\"/><ellipse class=\"ripple\" cx=\"160\" cy=\"150\" rx=\"70\" ry=\"11\" fill=\"none\" stroke=\"#FAF6EC\" stroke-width=\"1.4\" style=\"animation-delay:.7s\"/><g class=\"name\"><ellipse cx=\"160\" cy=\"150\" rx=\"88\" ry=\"32\" fill=\"#FAF6EC\" opacity=\".55\" filter=\"url(#fo-wash)\"/><text x=\"160\" y=\"160\" text-anchor=\"middle\" font-family=\"LXGW WenKai TC, Kaiti TC, serif\" font-weight=\"700\" font-size=\"32\" fill=\"#55703F\">赤腹松鼠</text></g><circle cx=\"60\" cy=\"130\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"60\" cy=\"130\" r=\"1.8\" fill=\"#E2B65A\"/><circle cx=\"270\" cy=\"160\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"270\" cy=\"160\" r=\"1.8\" fill=\"#E2B65A\"/><circle cx=\"110\" cy=\"190\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"110\" cy=\"190\" r=\"1.8\" fill=\"#E2B65A\"/></svg>"
+  },
+  "ENTP": {
+   "name": "黃喉貂",
+   "title": "機智辯士",
+   "keywords": "機靈、創新、愛挑戰常規",
+   "line": "你總能找到大家沒想過的辦法。",
+   "extra": {
+    "title": "認識真正的黃喉貂",
+    "text": "喉部有一片亮黃色的毛，常結伴行動，在樹上和地面都很靈活。"
+   },
+   "art": "<svg class=\"art reveal-art\" viewBox=\"0 0 320 210\" role=\"img\" aria-label=\"鏡湖倒影：黃喉貂\"><rect width=\"320\" height=\"210\" fill=\"#C9D6C0\" opacity=\".5\" filter=\"url(#fo-wash)\"/><circle cx=\"250\" cy=\"40\" r=\"16\" fill=\"#F7EBC6\" filter=\"url(#fo-wash)\"/><path fill=\"#55703F\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M30 34c20.8 0 32 17.6 27.200000000000003 36.800000000000004c11.200000000000001 6.4 8 27.200000000000003 -11.200000000000001 28.8h-33.6c-19.200000000000003-2-22.400000000000002-22.400000000000002-11.200000000000001-28.8c-4.800000000000001-19.200000000000003 6.4-36.800000000000004 28.8-36.800000000000004z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M30 90v-24M30 78.8l-6.4-6.4M30 74l7.2-7.2\"/></g><path fill=\"#6F8A5B\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M290 37c18.2 0 28 15.399999999999999 23.799999999999997 32.199999999999996c9.799999999999999 5.6 7 23.799999999999997 -9.799999999999999 25.2h-29.4c-16.799999999999997-2-19.599999999999998-19.599999999999998-9.799999999999999-25.2c-4.199999999999999-16.799999999999997 5.6-32.199999999999996 25.2-32.199999999999996z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M290 86v-21M290 76.2l-5.6-5.6M290 72l6.3-6.3\"/></g><path fill=\"#B9C9A5\" opacity=\"0.7\" filter=\"url(#fo-wash)\" d=\"M0 92q80-14 160 0t160 0v8H0z\"/><path fill=\"#8DB0A6\" opacity=\"0.75\" filter=\"url(#fo-wash)\" d=\"M0 98h320v112H0z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M30 112q14-3 28 0M250 120q20-4 40 0M80 190q20-4 40 0M220 196q16-3 32 0\"/></g><ellipse class=\"ripple\" cx=\"160\" cy=\"150\" rx=\"110\" ry=\"18\" fill=\"none\" stroke=\"#FAF6EC\" stroke-width=\"1.6\"/><ellipse class=\"ripple\" cx=\"160\" cy=\"150\" rx=\"70\" ry=\"11\" fill=\"none\" stroke=\"#FAF6EC\" stroke-width=\"1.4\" style=\"animation-delay:.7s\"/><g class=\"name\"><ellipse cx=\"160\" cy=\"150\" rx=\"70\" ry=\"32\" fill=\"#FAF6EC\" opacity=\".55\" filter=\"url(#fo-wash)\"/><text x=\"160\" y=\"160\" text-anchor=\"middle\" font-family=\"LXGW WenKai TC, Kaiti TC, serif\" font-weight=\"700\" font-size=\"32\" fill=\"#55703F\">黃喉貂</text></g><circle cx=\"60\" cy=\"130\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"60\" cy=\"130\" r=\"1.8\" fill=\"#E2B65A\"/><circle cx=\"270\" cy=\"160\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"270\" cy=\"160\" r=\"1.8\" fill=\"#E2B65A\"/><circle cx=\"110\" cy=\"190\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"110\" cy=\"190\" r=\"1.8\" fill=\"#E2B65A\"/></svg>"
+  },
+  "ESTJ": {
+   "name": "臺灣藍鵲",
+   "title": "巢群隊長",
+   "keywords": "有條理、負責、重效率",
+   "line": "有你在，整個家族都井然有序、安全無虞。",
+   "extra": {
+    "title": "認識真正的臺灣藍鵲",
+    "text": "台灣特有種，一家子會一起保衛鳥巢，哥哥姊姊還會幫忙照顧弟妹。"
+   },
+   "art": "<svg class=\"art reveal-art\" viewBox=\"0 0 320 210\" role=\"img\" aria-label=\"鏡湖倒影：臺灣藍鵲\"><rect width=\"320\" height=\"210\" fill=\"#C9D6C0\" opacity=\".5\" filter=\"url(#fo-wash)\"/><circle cx=\"250\" cy=\"40\" r=\"16\" fill=\"#F7EBC6\" filter=\"url(#fo-wash)\"/><path fill=\"#55703F\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M30 34c20.8 0 32 17.6 27.200000000000003 36.800000000000004c11.200000000000001 6.4 8 27.200000000000003 -11.200000000000001 28.8h-33.6c-19.200000000000003-2-22.400000000000002-22.400000000000002-11.200000000000001-28.8c-4.800000000000001-19.200000000000003 6.4-36.800000000000004 28.8-36.800000000000004z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M30 90v-24M30 78.8l-6.4-6.4M30 74l7.2-7.2\"/></g><path fill=\"#6F8A5B\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M290 37c18.2 0 28 15.399999999999999 23.799999999999997 32.199999999999996c9.799999999999999 5.6 7 23.799999999999997 -9.799999999999999 25.2h-29.4c-16.799999999999997-2-19.599999999999998-19.599999999999998-9.799999999999999-25.2c-4.199999999999999-16.799999999999997 5.6-32.199999999999996 25.2-32.199999999999996z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M290 86v-21M290 76.2l-5.6-5.6M290 72l6.3-6.3\"/></g><path fill=\"#B9C9A5\" opacity=\"0.7\" filter=\"url(#fo-wash)\" d=\"M0 92q80-14 160 0t160 0v8H0z\"/><path fill=\"#8DB0A6\" opacity=\"0.75\" filter=\"url(#fo-wash)\" d=\"M0 98h320v112H0z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M30 112q14-3 28 0M250 120q20-4 40 0M80 190q20-4 40 0M220 196q16-3 32 0\"/></g><ellipse class=\"ripple\" cx=\"160\" cy=\"150\" rx=\"110\" ry=\"18\" fill=\"none\" stroke=\"#FAF6EC\" stroke-width=\"1.6\"/><ellipse class=\"ripple\" cx=\"160\" cy=\"150\" rx=\"70\" ry=\"11\" fill=\"none\" stroke=\"#FAF6EC\" stroke-width=\"1.4\" style=\"animation-delay:.7s\"/><g class=\"name\"><ellipse cx=\"160\" cy=\"150\" rx=\"88\" ry=\"32\" fill=\"#FAF6EC\" opacity=\".55\" filter=\"url(#fo-wash)\"/><text x=\"160\" y=\"160\" text-anchor=\"middle\" font-family=\"LXGW WenKai TC, Kaiti TC, serif\" font-weight=\"700\" font-size=\"32\" fill=\"#55703F\">臺灣藍鵲</text></g><circle cx=\"60\" cy=\"130\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"60\" cy=\"130\" r=\"1.8\" fill=\"#E2B65A\"/><circle cx=\"270\" cy=\"160\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"270\" cy=\"160\" r=\"1.8\" fill=\"#E2B65A\"/><circle cx=\"110\" cy=\"190\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"110\" cy=\"190\" r=\"1.8\" fill=\"#E2B65A\"/></svg>"
+  },
+  "ESFJ": {
+   "name": "綠繡眼",
+   "title": "結伴凝聚者",
+   "keywords": "熱心、重和諧、照顧群體",
+   "line": "大家喜歡聚在你身邊，因為和你在一起很安心。",
+   "extra": {
+    "title": "認識真正的綠繡眼",
+    "text": "眼睛周圍有一圈白色眼圈，總是成群結伴，在枝頭間熱鬧地穿梭。"
+   },
+   "art": "<svg class=\"art reveal-art\" viewBox=\"0 0 320 210\" role=\"img\" aria-label=\"鏡湖倒影：綠繡眼\"><rect width=\"320\" height=\"210\" fill=\"#C9D6C0\" opacity=\".5\" filter=\"url(#fo-wash)\"/><circle cx=\"250\" cy=\"40\" r=\"16\" fill=\"#F7EBC6\" filter=\"url(#fo-wash)\"/><path fill=\"#55703F\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M30 34c20.8 0 32 17.6 27.200000000000003 36.800000000000004c11.200000000000001 6.4 8 27.200000000000003 -11.200000000000001 28.8h-33.6c-19.200000000000003-2-22.400000000000002-22.400000000000002-11.200000000000001-28.8c-4.800000000000001-19.200000000000003 6.4-36.800000000000004 28.8-36.800000000000004z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M30 90v-24M30 78.8l-6.4-6.4M30 74l7.2-7.2\"/></g><path fill=\"#6F8A5B\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M290 37c18.2 0 28 15.399999999999999 23.799999999999997 32.199999999999996c9.799999999999999 5.6 7 23.799999999999997 -9.799999999999999 25.2h-29.4c-16.799999999999997-2-19.599999999999998-19.599999999999998-9.799999999999999-25.2c-4.199999999999999-16.799999999999997 5.6-32.199999999999996 25.2-32.199999999999996z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M290 86v-21M290 76.2l-5.6-5.6M290 72l6.3-6.3\"/></g><path fill=\"#B9C9A5\" opacity=\"0.7\" filter=\"url(#fo-wash)\" d=\"M0 92q80-14 160 0t160 0v8H0z\"/><path fill=\"#8DB0A6\" opacity=\"0.75\" filter=\"url(#fo-wash)\" d=\"M0 98h320v112H0z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M30 112q14-3 28 0M250 120q20-4 40 0M80 190q20-4 40 0M220 196q16-3 32 0\"/></g><ellipse class=\"ripple\" cx=\"160\" cy=\"150\" rx=\"110\" ry=\"18\" fill=\"none\" stroke=\"#FAF6EC\" stroke-width=\"1.6\"/><ellipse class=\"ripple\" cx=\"160\" cy=\"150\" rx=\"70\" ry=\"11\" fill=\"none\" stroke=\"#FAF6EC\" stroke-width=\"1.4\" style=\"animation-delay:.7s\"/><g class=\"name\"><ellipse cx=\"160\" cy=\"150\" rx=\"70\" ry=\"32\" fill=\"#FAF6EC\" opacity=\".55\" filter=\"url(#fo-wash)\"/><text x=\"160\" y=\"160\" text-anchor=\"middle\" font-family=\"LXGW WenKai TC, Kaiti TC, serif\" font-weight=\"700\" font-size=\"32\" fill=\"#55703F\">綠繡眼</text></g><circle cx=\"60\" cy=\"130\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"60\" cy=\"130\" r=\"1.8\" fill=\"#E2B65A\"/><circle cx=\"270\" cy=\"160\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"270\" cy=\"160\" r=\"1.8\" fill=\"#E2B65A\"/><circle cx=\"110\" cy=\"190\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"110\" cy=\"190\" r=\"1.8\" fill=\"#E2B65A\"/></svg>"
+  },
+  "ENFJ": {
+   "name": "梅花鹿",
+   "title": "林間引路者",
+   "keywords": "感染力強、鼓舞人心",
+   "line": "你走在前面，大家就相信前方一定有路。",
+   "extra": {
+    "title": "認識真正的梅花鹿",
+    "text": "台灣梅花鹿曾在野外消失，經過復育，如今又在屏東墾丁的山林間奔跑。"
+   },
+   "art": "<svg class=\"art reveal-art\" viewBox=\"0 0 320 210\" role=\"img\" aria-label=\"鏡湖倒影：梅花鹿\"><rect width=\"320\" height=\"210\" fill=\"#C9D6C0\" opacity=\".5\" filter=\"url(#fo-wash)\"/><circle cx=\"250\" cy=\"40\" r=\"16\" fill=\"#F7EBC6\" filter=\"url(#fo-wash)\"/><path fill=\"#55703F\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M30 34c20.8 0 32 17.6 27.200000000000003 36.800000000000004c11.200000000000001 6.4 8 27.200000000000003 -11.200000000000001 28.8h-33.6c-19.200000000000003-2-22.400000000000002-22.400000000000002-11.200000000000001-28.8c-4.800000000000001-19.200000000000003 6.4-36.800000000000004 28.8-36.800000000000004z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M30 90v-24M30 78.8l-6.4-6.4M30 74l7.2-7.2\"/></g><path fill=\"#6F8A5B\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M290 37c18.2 0 28 15.399999999999999 23.799999999999997 32.199999999999996c9.799999999999999 5.6 7 23.799999999999997 -9.799999999999999 25.2h-29.4c-16.799999999999997-2-19.599999999999998-19.599999999999998-9.799999999999999-25.2c-4.199999999999999-16.799999999999997 5.6-32.199999999999996 25.2-32.199999999999996z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M290 86v-21M290 76.2l-5.6-5.6M290 72l6.3-6.3\"/></g><path fill=\"#B9C9A5\" opacity=\"0.7\" filter=\"url(#fo-wash)\" d=\"M0 92q80-14 160 0t160 0v8H0z\"/><path fill=\"#8DB0A6\" opacity=\"0.75\" filter=\"url(#fo-wash)\" d=\"M0 98h320v112H0z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M30 112q14-3 28 0M250 120q20-4 40 0M80 190q20-4 40 0M220 196q16-3 32 0\"/></g><ellipse class=\"ripple\" cx=\"160\" cy=\"150\" rx=\"110\" ry=\"18\" fill=\"none\" stroke=\"#FAF6EC\" stroke-width=\"1.6\"/><ellipse class=\"ripple\" cx=\"160\" cy=\"150\" rx=\"70\" ry=\"11\" fill=\"none\" stroke=\"#FAF6EC\" stroke-width=\"1.4\" style=\"animation-delay:.7s\"/><g class=\"name\"><ellipse cx=\"160\" cy=\"150\" rx=\"70\" ry=\"32\" fill=\"#FAF6EC\" opacity=\".55\" filter=\"url(#fo-wash)\"/><text x=\"160\" y=\"160\" text-anchor=\"middle\" font-family=\"LXGW WenKai TC, Kaiti TC, serif\" font-weight=\"700\" font-size=\"32\" fill=\"#55703F\">梅花鹿</text></g><circle cx=\"60\" cy=\"130\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"60\" cy=\"130\" r=\"1.8\" fill=\"#E2B65A\"/><circle cx=\"270\" cy=\"160\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"270\" cy=\"160\" r=\"1.8\" fill=\"#E2B65A\"/><circle cx=\"110\" cy=\"190\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"110\" cy=\"190\" r=\"1.8\" fill=\"#E2B65A\"/></svg>"
+  },
+  "ENTJ": {
+   "name": "臺灣黑熊",
+   "title": "森林領袖",
+   "keywords": "果決、有魄力、善統籌",
+   "line": "你不只守護森林，還規劃好它下一個百年。",
+   "extra": {
+    "title": "認識真正的臺灣黑熊",
+    "text": "胸前有一道白色的 V 字斑紋，是台灣最大型的陸生哺乳動物。"
+   },
+   "art": "<svg class=\"art reveal-art\" viewBox=\"0 0 320 210\" role=\"img\" aria-label=\"鏡湖倒影：臺灣黑熊\"><rect width=\"320\" height=\"210\" fill=\"#C9D6C0\" opacity=\".5\" filter=\"url(#fo-wash)\"/><circle cx=\"250\" cy=\"40\" r=\"16\" fill=\"#F7EBC6\" filter=\"url(#fo-wash)\"/><path fill=\"#55703F\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M30 34c20.8 0 32 17.6 27.200000000000003 36.800000000000004c11.200000000000001 6.4 8 27.200000000000003 -11.200000000000001 28.8h-33.6c-19.200000000000003-2-22.400000000000002-22.400000000000002-11.200000000000001-28.8c-4.800000000000001-19.200000000000003 6.4-36.800000000000004 28.8-36.800000000000004z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M30 90v-24M30 78.8l-6.4-6.4M30 74l7.2-7.2\"/></g><path fill=\"#6F8A5B\" opacity=\"0.5\" filter=\"url(#fo-wash)\" d=\"M290 37c18.2 0 28 15.399999999999999 23.799999999999997 32.199999999999996c9.799999999999999 5.6 7 23.799999999999997 -9.799999999999999 25.2h-29.4c-16.799999999999997-2-19.599999999999998-19.599999999999998-9.799999999999999-25.2c-4.199999999999999-16.799999999999997 5.6-32.199999999999996 25.2-32.199999999999996z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M290 86v-21M290 76.2l-5.6-5.6M290 72l6.3-6.3\"/></g><path fill=\"#B9C9A5\" opacity=\"0.7\" filter=\"url(#fo-wash)\" d=\"M0 92q80-14 160 0t160 0v8H0z\"/><path fill=\"#8DB0A6\" opacity=\"0.75\" filter=\"url(#fo-wash)\" d=\"M0 98h320v112H0z\"/><g filter=\"url(#fo-rough)\"><path stroke=\"#7A5A43\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\" d=\"M30 112q14-3 28 0M250 120q20-4 40 0M80 190q20-4 40 0M220 196q16-3 32 0\"/></g><ellipse class=\"ripple\" cx=\"160\" cy=\"150\" rx=\"110\" ry=\"18\" fill=\"none\" stroke=\"#FAF6EC\" stroke-width=\"1.6\"/><ellipse class=\"ripple\" cx=\"160\" cy=\"150\" rx=\"70\" ry=\"11\" fill=\"none\" stroke=\"#FAF6EC\" stroke-width=\"1.4\" style=\"animation-delay:.7s\"/><g class=\"name\"><ellipse cx=\"160\" cy=\"150\" rx=\"88\" ry=\"32\" fill=\"#FAF6EC\" opacity=\".55\" filter=\"url(#fo-wash)\"/><text x=\"160\" y=\"160\" text-anchor=\"middle\" font-family=\"LXGW WenKai TC, Kaiti TC, serif\" font-weight=\"700\" font-size=\"32\" fill=\"#55703F\">臺灣黑熊</text></g><circle cx=\"60\" cy=\"130\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"60\" cy=\"130\" r=\"1.8\" fill=\"#E2B65A\"/><circle cx=\"270\" cy=\"160\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"270\" cy=\"160\" r=\"1.8\" fill=\"#E2B65A\"/><circle cx=\"110\" cy=\"190\" r=\"5\" fill=\"#E2B65A\" opacity=\".5\" filter=\"url(#fo-glow)\"/><circle cx=\"110\" cy=\"190\" r=\"1.8\" fill=\"#E2B65A\"/></svg>"
+  }
+ }
+}
