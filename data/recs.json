@@ -1,0 +1,744 @@
+{
+ "_說明": "16 型「本命書房」。資料來源：咖必冊店 MBTI 16型人格繪本推薦報告（2026-10-02）。label/theme 顯示為書房標題，intro 為書房介紹；books 每本：title 書名、author 作者、isbn、price 定價、note 推薦語（顯示在卡片上）、desc 介紹（點「看介紹」展開）、url 官網商品頁（有填才會變成可點的連結，沒填就顯示「店內有售」）、img 封面圖網址（可省略）。moreUrl 留空時連到 site.json 的 defaultMoreUrl。",
+ "source": "咖必冊店 MBTI 16型人格繪本推薦報告-1002",
+ "types": {
+  "ISTJ": {
+   "label": "負責的實踐者",
+   "theme": "負責的實踐者",
+   "intro": "安靜、嚴謹、重視責任與承諾的你，喜歡清楚的規範與可預期的節奏，厭惡臨時變卦與空泛的話。這三本書，陪你看見「堅持」與「傳承」最踏實的樣子。",
+   "books": [
+    {
+     "title": "阿吉的魔法紅球",
+     "author": "松丘光",
+     "isbn": "9786267140697",
+     "price": 330,
+     "note": "心比魔法更強大——你一直都懂這個道理。",
+     "desc": "阿吉撿到一顆能讓時間快轉、跳過困難的魔法球，卻在每個「不行、不行」的忍耐中，學會毅力與自信才是真正的魔法。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=68",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/bc3ac2842bf42eba926bd1070821ef8c.jpg"
+    },
+    {
+     "title": "阿長師ê西裝店【台文繪本】",
+     "author": "陳麗君",
+     "isbn": "9786267828434",
+     "price": 420,
+     "note": "一針一線，是你最熟悉的語言。",
+     "desc": "老裁縫師傅一輩子專注於量身、剪裁、縫製，用台語娓娓道來西裝店裡的職人精神與歲月記憶，對重視責任與扎實手藝的你格外親切。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=69",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/25df78bc7c5c5b34c19bc336fdab08d1.jpg"
+    },
+    {
+     "title": "繪本教養地圖：孩子需要的繪本180選",
+     "author": "海狗房東",
+     "isbn": "9789576583377",
+     "price": 380,
+     "note": "有系統、有依據，是你做決定前最安心的功課。",
+     "desc": "整合108課綱分類、精選180本繪本的教養工具書，條理分明、有憑有據，適合喜歡先做好功課、再按部就班行動的你。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=70",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/bacb65195167c878b4c0b9edf5c575af.jpg"
+    },
+    {
+     "title": "注音練習",
+     "author": "林儀・薛慧瑩",
+     "isbn": "9789865306878",
+     "price": 380,
+     "note": "一筆一畫，你相信慢慢練，總會寫成一首詩。",
+     "desc": "一位不識字的母親，老了以後偷偷練習寫字。林儀用注音ㄅ到ㄦ寫成林榮三文學獎首獎的詩，送給相信持之以恆、珍惜傳承的你。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=128",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/kapi_cover_zhuyin.jpg"
+    }
+   ],
+   "moreUrl": ""
+  },
+  "ISFJ": {
+   "label": "務實的協助者",
+   "theme": "務實的協助者",
+   "intro": "溫和、盡責、細心的你，總是默默記得別人的喜好、主動提供實際幫助。這三本書，送給習慣把別人放在前面、偶爾也該被好好照顧的你。",
+   "books": [
+    {
+     "title": "媽媽，對不起！",
+     "author": "宮西達也",
+     "isbn": "9786267140901",
+     "price": 350,
+     "note": "你也值得，被溫柔地說一聲「對不起」。",
+     "desc": "宮西達也獻給媽媽的育兒支援繪本，用孩子的視角寫下一句句心疼與體諒，提醒每天默默付出的照顧者：你的辛苦，被看見了。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=71",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/01ff7346cf098e8d0b4746f125b220a8.jpg"
+    },
+    {
+     "title": "好佳哉！",
+     "author": "陶樂蒂",
+     "isbn": "9786267281826",
+     "price": 340,
+     "note": "生活裡的小小好運，都是你用心換來的。",
+     "desc": "獅子、大象和小老鼠的生活品格故事，台華雙語呈現日常裡互相照顧的溫暖細節，貼近你重視和諧、願意為他人著想的個性。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=72",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/3f1572b8e753589f90db0ecd016d02d4.jpg"
+    },
+    {
+     "title": "書店家之味：闆娘的親子繪本料理",
+     "author": "Sylvie",
+     "isbn": "9789865304263",
+     "price": 380,
+     "note": "用一道菜、一本書，把愛端上桌。",
+     "desc": "書店老闆娘分享親子共讀與料理的日常，用食物與故事交織出家的味道，呼應你擅長用具體行動表達關心的溫暖本性。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=73",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/91358b7ba6aea03bfbb5d0d60dcf46af.jpg"
+    },
+    {
+     "title": "雪中遇見狼",
+     "author": "馬修・科戴爾",
+     "isbn": "9789861898612",
+     "price": 300,
+     "note": "就算自己也在發抖，你還是會先把別人抱起來。",
+     "desc": "暴風雪裡，紅外套女孩遇見走失的小狼。她也很怕，還是把牠抱起來送回狼群；換她倒下時，狼群也沒有離開。凱迪克金牌無字繪本，送給總是默默伸手、卻常忘了自己也需要被接住的你。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=129",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/11/01/32e331ad77bc269aefae92028e1f08f1.jpg"
+    }
+   ],
+   "moreUrl": ""
+  },
+  "INFJ": {
+   "label": "洞察的遠見者",
+   "theme": "洞察的遠見者",
+   "intro": "富洞察力、重視意義的你，善於看見事物背後的模式，渴望用理想幫助他人成長。這三本書，陪你在深度對話與獨處沉澱之間，找到安放情感的空間。",
+   "books": [
+    {
+     "title": "少年與祈念之樹",
+     "author": "東野圭吾",
+     "isbn": "9786267735848",
+     "price": 480,
+     "note": "你一直在替別人，看見一個更好的未來。",
+     "desc": "東野圭吾作家生涯40週年首部全齡繪本，少年向樟樹女神祈求看見未來，故事溫暖深刻，呼應你對意義與願景的執著追尋。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=74",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/8092524ed5ae5696be05d30c3e1516b2.jpg"
+    },
+    {
+     "title": "男孩、鼴鼠、狐狸與馬",
+     "author": "查理．麥克斯",
+     "isbn": "9789863987871",
+     "price": 699,
+     "note": "「幫幫我」，是你教會別人、也最該對自己說的話。",
+     "desc": "全球暢銷療癒繪本，四個角色在旅程中學會坦誠脆弱、接受自己，字句精煉卻充滿哲思，是深度共感者最容易落淚的一本書。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=75",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/5bb3b1d3591997befde99b6e78ae44a7.jpg"
+    },
+    {
+     "title": "森林裡的黑鳥─爺爺去哪裡了？",
+     "author": "鄭秋麗",
+     "isbn": "9786263932678",
+     "price": 350,
+     "note": "你總是最溫柔地，陪別人走過失去。",
+     "desc": "以生命教育角度撫慰害怕失去親人的孩子，引導讀者釋放悲傷、走出憂鬱與恐慌，貼近你善於傾聽、願意承接他人情緒的特質。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=76",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/43220a2528b375bde3c3a0c7ee93150e.jpg"
+    },
+    {
+     "title": "熊熊很煩惱",
+     "author": "娜塔莉亞．莎洛什維利",
+     "isbn": "9786267779781",
+     "price": 450,
+     "note": "腦袋裡的「如果」停不下來？你也值得一個溫柔的結局。",
+     "desc": "大熊出門買餅乾，「如果」一路轉個不停，擔心的事幾乎都成真了，結局卻不壞。送給總是想得很遠、替每種可能先擔心一次的你。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=121",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/kapi_cover_bear.jpg"
+    }
+   ],
+   "moreUrl": ""
+  },
+  "INTJ": {
+   "label": "概念規劃者",
+   "theme": "概念規劃者",
+   "intro": "獨立、具策略思維的你，擅長把構想變成長遠計畫，偏好自主判斷、不喜歡沒有效率的事。這三本書，獻給習慣用系統與邏輯理解世界的你。",
+   "books": [
+    {
+     "title": "世界上最無聊的書",
+     "author": "布蘭登．山德森",
+     "isbn": "9786267672068",
+     "price": 380,
+     "note": "連「無聊」都能被你設計成一套精密系統。",
+     "desc": "以龐大魔法體系聞名的奇幻天才山德森，首部繪本創作充滿結構性的巧思與後設幽默，對喜歡拆解規則、重新佈局的你別具樂趣。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=77",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/c376239fa7e1f5df4676e48697126143.jpg"
+    },
+    {
+     "title": "旅之繪本 X：荷蘭",
+     "author": "安野光雅",
+     "isbn": "9789862746165",
+     "price": 360,
+     "note": "不說一句話，你也能看懂整座城市的脈絡。",
+     "desc": "無字旅行繪本大師安野光雅細膩描繪荷蘭街景與歷史，讀者需要獨立觀察、自行拼湊線索，適合喜歡安靜鑽研細節的你。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=78",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/74481cf36b31ff7c14363234c722a9bc.jpg"
+    },
+    {
+     "title": "石虎的厝（台語兒童公民繪本微動畫3）",
+     "author": "莊佳穎",
+     "isbn": "9789578019300",
+     "price": 550,
+     "note": "你看得見棲地消失背後，整套系統的崩壞。",
+     "desc": "從石虎棲地保育出發，帶孩子思考開發與生態的長期平衡，呼應你習慣從大局著眼、重視長遠規劃的思考方式。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=79",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/f875ff055585c96ca0ec61bab59a108e.jpg"
+    }
+   ],
+   "moreUrl": ""
+  },
+  "ISTP": {
+   "label": "邏輯務實者",
+   "theme": "邏輯務實者",
+   "intro": "冷靜、務實，喜歡了解事物如何運作的你，重視自由與效率，不愛多餘的規範。這三本書，陪你動手拆解、親自驗證這個世界。",
+   "books": [
+    {
+     "title": "一隻狐狸：一本驚險萬分的數數繪本",
+     "author": "凱特．瑞德",
+     "isbn": "9789863386759",
+     "price": 320,
+     "note": "情勢一變，你早就算好下一步。",
+     "desc": "一隻狐狸悄悄接近雞舍，畫面張力十足的倒數驚險故事，考驗讀者冷靜觀察、快速判斷情勢的能力，正合你的胃口。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=80",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/e6556f972afca757bb1cebef6a99b4c3.jpg"
+    },
+    {
+     "title": "潛入迷你王國：小巧蜂蟻，驚奇無比",
+     "author": "安娜．貞洛斯基",
+     "isbn": "9786269576005",
+     "price": 550,
+     "note": "越小的世界，你越想親手翻開看個仔細。",
+     "desc": "大開本精美生態翻翻書，帶你實際動手掀開每一頁，近距離觀察蜂蟻如何分工運作，滿足你對機制與構造的好奇心。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=81",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/da5ffcc3016a671ce51f8bdbdd84c8b5.jpg"
+    },
+    {
+     "title": "阿皮佮阿敏（台語兒童公民繪本微動畫4）",
+     "author": "莊佳穎",
+     "isbn": "9786267463239",
+     "price": 550,
+     "note": "遇到問題，你從來不等別人給答案。",
+     "desc": "用台語講述生活中具體的公民議題與解決方法，貼近你重視實際、動手解決眼前問題的務實性格。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=82",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/be66802fed0d5fde135e3c41b3992bf2.jpg"
+    },
+    {
+     "title": "暴風雨",
+     "author": "布萊恩．弗洛卡・席尼．史密斯",
+     "isbn": "9786269788590",
+     "price": 400,
+     "note": "比起聽說，你更想親自走進風裡看看。",
+     "desc": "暴風雨來臨前，兄妹手牽手穿過樹林和海岸，想親身感受一次風暴。席尼．史密斯厚重的水彩，適合相信親身體驗、冷靜面對變化的你。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=122",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/kapi_cover_storm.jpg"
+    }
+   ],
+   "moreUrl": ""
+  },
+  "ISFP": {
+   "label": "多才的支持者",
+   "theme": "多才的支持者",
+   "intro": "溫柔、敏感，忠於自我價值的你，對色彩與質感特別敏銳，習慣用行動而非言語表達心意。這三本書，陪你安放那些說不出口的感受。",
+   "books": [
+    {
+     "title": "泥巴殿下：泥巴國的公主",
+     "author": "碧翠絲‧阿雷馬娜",
+     "isbn": "9786269923236",
+     "price": 450,
+     "note": "連討厭的心情，都值得被好好接住。",
+     "desc": "一個壞情緒爆發的午後，女孩墜入地底的泥巴國，與泥巴公主一起讓憤怒與悲傷盡情發洩，最後選擇帶著被接納的自己回到地面。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=83",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/0e0047e55f7006613bd63dd5949d81f0.jpg"
+    },
+    {
+     "title": "我是黑天鵝（藝術與生活繪本1）",
+     "author": "劉清彥",
+     "isbn": "9786263050327",
+     "price": 320,
+     "note": "與眾不同，從來不是你需要修正的地方。",
+     "desc": "以藝術視角描繪一隻與群體不同的黑天鵝，探討獨特身分與自我認同，呼應你忠於自己、不輕易被他人定義的價值觀。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=84",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/594dcfd2ef65068af14a905c38372e67.jpg"
+    },
+    {
+     "title": "無字想像繪本1：蜜蜂與我",
+     "author": "艾莉森‧傑伊",
+     "isbn": "9789864271139",
+     "price": 280,
+     "note": "不需要文字，你的世界本來就很豐富。",
+     "desc": "全無字的想像力繪本，畫面細膩唯美，留給每位讀者自由詮釋的空間，最適合用感受而非邏輯去閱讀世界的你。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=85",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/e1bf55e33f75a342267f14b69b66559b.jpg"
+    },
+    {
+     "title": "花布少年：瓦蘭廷的彩色世界",
+     "author": "琪亞拉．梅扎拉瑪・雷薩．達勒文",
+     "isbn": "9789570862164",
+     "price": 320,
+     "note": "你用自己喜歡的顏色，溫柔地回應這個世界。",
+     "desc": "愛色彩、愛裁縫的瓦蘭廷被嘲笑，在縫紉機前慢慢療傷，最後縫了一件 T 恤送給對方。入選波隆那插畫展，送給用美感和雙手表達心意的你。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=125",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/kapi_cover_valentin.jpg"
+    }
+   ],
+   "moreUrl": ""
+  },
+  "INFP": {
+   "label": "深思的理想主義者",
+   "theme": "深思的理想主義者",
+   "intro": "富想像力、重視核心價值的你，受自身理想驅動，也對他人的內心世界充滿好奇。這三本書，陪你在理想與現實之間，找到安放自己的位置。",
+   "books": [
+    {
+     "title": "販賣幸福的鴿子先生",
+     "author": "大衛．卡利",
+     "isbn": "9786267594353",
+     "price": 400,
+     "note": "幸福到底能不能用買的，你心裡其實早有答案。",
+     "desc": "鴿子先生沿街販售裝在罐子裡的「幸福」，文字不多卻充滿詩意與哲理，結局出人意料，邀請讀者細細思索真正的幸福是什麼。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=86",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/680a8114fd3aa85cf713d402f3136360.jpg"
+    },
+    {
+     "title": "小青鳥與茉莉花",
+     "author": "萊拉．庫巴",
+     "isbn": "9786267483688",
+     "price": 400,
+     "note": "渴望自由，也渴望有個地方能被溫柔記得。",
+     "desc": "以細膩抒情的筆觸描繪一段關於陪伴與思念的故事，畫面溫柔詩意，適合願意靜下心感受角色內心世界的你。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=87",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/233b5fd1e5e72e2cc9ee88bc6bbdcf4d.jpg"
+    },
+    {
+     "title": "可可的新舊衣（藝術與生活繪本3）",
+     "author": "劉清彥",
+     "isbn": "9786263055940",
+     "price": 360,
+     "note": "換上新的樣子之前，你會先跟舊的自己好好道別。",
+     "desc": "透過一件件新舊衣裳，探討成長中身分與自我的轉變，溫柔呈現改變背後的情感掙扎，貼近你重視內在真實感受的特質。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=88",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/15fc84dde3d4662cc9693d6e18734b71.jpg"
+    },
+    {
+     "title": "吹泡泡的人",
+     "author": "巫佳蓮・Hannah Shieh 謝佳淇",
+     "isbn": "9789862944745",
+     "price": 420,
+     "note": "你做一件事，從來不是為了掌聲。",
+     "desc": "他在夕陽下吹泡泡只是因為喜歡，掌聲越來越多，卻再也不想吹了。一則溫柔的寓言，提醒重視初心、為熱愛而做的你：別弄丟一開始的快樂。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=126",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/kapi_cover_bubble.jpg"
+    }
+   ],
+   "moreUrl": ""
+  },
+  "INTP": {
+   "label": "客觀分析者",
+   "theme": "客觀分析者",
+   "intro": "好奇、客觀，熱衷分析概念與理論的你，喜歡從不同角度質疑既有假設，思考獨立而彈性。這三本書，陪你拆解「為什麼」背後的邏輯。",
+   "books": [
+    {
+     "title": "做繪本的人",
+     "author": "陳志勇、碧翠絲‧阿雷馬娜、雍．卡拉森等12位大師",
+     "isbn": "9786264330008",
+     "price": 750,
+     "note": "你著迷的從來不是答案，而是推導答案的那套方法。",
+     "desc": "集結12位國際繪本大師，剖析他們各自的創作思路與方法，像一本「繪本創作的元理論」，滿足你對流程與原理的分析癖好。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=89",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/66d9a34cd89f8e75c538229180ccebb5.jpg"
+    },
+    {
+     "title": "奇形怪狀的雲：逗逗鎮幼兒氣象繪本",
+     "author": "段張取藝",
+     "isbn": "9786267474228",
+     "price": 250,
+     "note": "天上的雲，在你眼裡都是待分類的資料。",
+     "desc": "用好玩的角色帶讀者認識各種雲的形狀與成因，把抽象的氣象知識變成可觀察、可歸納的現象，適合愛拆解自然規律的你。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=90",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/4553c9bc2e2882cf160efa3d43efb6a2.jpg"
+    },
+    {
+     "title": "Square（繪本大師雍．卡拉森【形狀三部曲：2】）",
+     "author": "Jon Klassen",
+     "isbn": "9781406382921",
+     "price": 439,
+     "note": "別人覺得理所當然的事，你總要先問一句「真的嗎？」",
+     "desc": "國際繪本大師雍．卡拉森的極簡冷幽默作品，用一塊方形石頭探討認知與誤解的落差，荒謬邏輯背後藏著耐人尋味的哲思。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=91",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/75b7f2c3827a3a41b0916c75fc30486c.jpg"
+    },
+    {
+     "title": "投給我！",
+     "author": "班．克蘭頓",
+     "isbn": "9786263490178",
+     "price": 320,
+     "note": "比起誰喊得大聲，你更在意那句話有沒有道理。",
+     "desc": "驢子和大象站上台拉票，從說優點變成互丟泥巴，最後把問題丟回讀者：這些話，真的是你選擇的理由嗎？送給習慣拆解話術、追問理由的你。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=119",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/kapi_cover_voteme.jpg"
+    }
+   ],
+   "moreUrl": ""
+  },
+  "ESTP": {
+   "label": "活力問題解決者",
+   "theme": "活力問題解決者",
+   "intro": "精力充沛、行動派的你，喜歡在行動中學習，對冗長的理論沒有耐心。這三本書，節奏明快、充滿即興樂趣，一翻開就停不下來。",
+   "books": [
+    {
+     "title": "瘋狂機器人湯（會變身成機器人的繪本）",
+     "author": "亞當‧魯賓",
+     "isbn": "9786263960886",
+     "price": 450,
+     "note": "管它會發生什麼事，先喝了再說！",
+     "desc": "一碗湯喝下去竟然變身成機器人，情節荒誕瘋狂、節奏飛快，充滿意想不到的轉折，完全對上你愛冒險、不怕出狀況的性格。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=92",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/27d7f880e6fee845c0b5f275c6697f7b.jpg"
+    },
+    {
+     "title": "被雲踩到了！？",
+     "author": "赤川明",
+     "isbn": "9786264330213",
+     "price": 400,
+     "note": "天上掉下來的意外，你向來來者不拒。",
+     "desc": "一個突如其來、充滿想像力的荒謬事件，用輕快幽默的方式帶讀者體驗意外與驚奇，適合喜歡刺激、享受當下的你。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=93",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/fb6a205787d53613e7202e41d1209f72.jpg"
+    },
+    {
+     "title": "這是什麼三明治呢？",
+     "author": "田中光",
+     "isbn": "9786267808115",
+     "price": 360,
+     "note": "規則是拿來打破的，三明治也是。",
+     "desc": "日本繪本獎得主田中光最新作品，用天馬行空的方式重新定義「三明治」，幽默又出人意料，呼應你勇於嘗試、不按牌理出牌的行動力。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=94",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/8b3646175127fdb1a6dc5eea1bd82e4a.jpg"
+    },
+    {
+     "title": "不愛穿裙子的美莉",
+     "author": "鄭博真・袁知芃",
+     "isbn": "9789869844703",
+     "price": 320,
+     "note": "穿裙子不好爬？那就一起想個更好的辦法。",
+     "desc": "活潑的美莉不愛穿裙子，藝術課上大家設計喜歡的衣服，學校最後訂出「自主服裝日」。熟悉的台灣校園，獻給行動派、遇到問題就動手解決的你。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=124",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/kapi_cover_meili.jpg"
+    }
+   ],
+   "moreUrl": ""
+  },
+  "ESFP": {
+   "label": "熱情的即興者",
+   "theme": "熱情的即興者",
+   "intro": "熱情、友善、愛玩的你，享受與人相處和各種新鮮體驗，為周圍帶來歡樂。這三本書，色彩繽紛、充滿感官樂趣，陪你盡情享受當下。",
+   "books": [
+    {
+     "title": "熱天的時陣：嚕嚕的夏天",
+     "author": "儲玉玲",
+     "isbn": "9789570858600",
+     "price": 300,
+     "note": "夏天的快樂，你從來不會錯過一秒。",
+     "desc": "台文中文雙語繪本，描繪孩子在炎熱夏日裡的日常冒險與歡笑，畫面明亮生動，呼應你樂於享受當下、感染周遭氣氛的個性。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=62",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/e1a426ca27c39711a2ca86622f13b0de.jpg"
+    },
+    {
+     "title": "崔麗君「春夏秋冬」四季繪本套書",
+     "author": "崔麗君",
+     "isbn": "4711132389067",
+     "price": 1150,
+     "note": "每個季節，你都有一場新的派對要籌備。",
+     "desc": "春天野餐、夏天吃西瓜、秋天施魔法、交換禮物，四季套書充滿節慶感與團聚的歡樂氣氛，正是你熱愛的生活節奏。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=95",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/ac994e394ea0bc10365e6a3eee806157.jpg"
+    },
+    {
+     "title": "媽媽變魔術（繪本創作14週年紀念版）",
+     "author": "童嘉",
+     "isbn": "9789862418239",
+     "price": 270,
+     "note": "平凡的日常，到你手裡總能變出驚喜。",
+     "desc": "媽媽用想像力把家常瑣事變成一場場小魔術，溫馨逗趣，呼應你善於把平淡時刻變得生動有趣的天賦。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=96",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/14417c9c952c7ea465ce7683989dd339.jpg"
+    },
+    {
+     "title": "我的頭頂長了一朵香菇",
+     "author": "朱品璇",
+     "isbn": "9786267594384",
+     "price": 400,
+     "note": "煩惱長出來了？那就找朋友一起想些奇怪的辦法。",
+     "desc": "鴨子頭上長出一朵叫「煩惱」的香菇，越想忘記長得越大，朋友們一起想了好多奇怪的辦法。好笑又療癒，適合樂觀、喜歡和朋友一起面對的你。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=127",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/kapi_cover_mushroom.jpg"
+    }
+   ],
+   "moreUrl": ""
+  },
+  "ENFP": {
+   "label": "富想像力的激勵者",
+   "theme": "富想像力的激勵者",
+   "intro": "熱情、富想像力的你，能把看似無關的想法連結起來，用熱情鼓舞他人看見可能性。這三本書，陪你繼續相信、繼續飛。",
+   "books": [
+    {
+     "title": "好想飛的兔老大",
+     "author": "Q-rais",
+     "isbn": "9789578544505",
+     "price": 340,
+     "note": "就算大家都說不可能，你還是想試試看。",
+     "desc": "日本《MOE》繪本屋大賞新人獎作品，描繪一隻一心想飛上天的兔子，即使不被理解仍勇敢追夢，呼應你對可能性永不放棄的熱情。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=97",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/f4c6ce6e7d018c44aee36b8b77f02db6.jpg"
+    },
+    {
+     "title": "范文芳的雙語繪本：大聲的棒棒",
+     "author": "范文芳",
+     "isbn": "9786267051047",
+     "price": 380,
+     "note": "你的聲音，本來就值得被大聲說出來。",
+     "desc": "雙語繪本鼓勵孩子勇敢表達自己、建立自信，明快活潑的節奏很貼近你善於激勵他人、樂於分享想法的特質。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=98",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/bff2738e5e8b1b316f789fff4b77c54f.jpg"
+    },
+    {
+     "title": "台語版幾米經典繪本套書",
+     "author": "幾米",
+     "isbn": "9991120925032",
+     "price": 800,
+     "note": "平凡日子裡，你總能看見別人沒發現的詩意。",
+     "desc": "幾米經典作品的台語版，用詩意畫面與淡淡哲思描繪都市人心，激發讀者對生活不同角度的想像，正合你熱愛連結與啟發他人的性格。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=99",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/4f99aa1f876227258ea7b619b309bde8.jpg"
+    }
+   ],
+   "moreUrl": ""
+  },
+  "ENTP": {
+   "label": "進取的探索者",
+   "theme": "進取的探索者",
+   "intro": "機智、好奇，敢於挑戰既有做法的你，擅長從不同角度看問題，喜歡辯論與腦力激盪。這三本書，陪你用新的角度重新看世界。",
+   "books": [
+    {
+     "title": "Circle（繪本大師雍．卡拉森【形狀三部曲：3】）",
+     "author": "Mac Barnett, Jon Klassen",
+     "isbn": "9781406390377",
+     "price": 439,
+     "note": "規則是圓的、方的，還是你說了算？",
+     "desc": "國際繪本大師雍．卡拉森的冷幽默代表作，用三個幾何形狀探討權威、規則與從眾心理，荒謬對話充滿辯證趣味，正中你愛挑戰常規的下懷。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=100",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/a3b165c3114b46627751a1bea7265ee1.jpg"
+    },
+    {
+     "title": "【SDGs主題繪本】城市中的森林",
+     "author": "安德烈亞．柯提斯",
+     "isbn": "9786267525043",
+     "price": 420,
+     "note": "別人只看見水泥叢林，你已經在重新設計城市。",
+     "desc": "認識都市樹木與永續發展、氣候變遷議題的知識繪本，提供大量思辨素材，適合喜歡用新角度挑戰既有城市規劃觀念的你。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=101",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/ce9a49e7cbfe40feb37416cb46d117ec.jpg"
+    },
+    {
+     "title": "不要小看我：33本給大人的療癒暖心英文繪本",
+     "author": "李貞慧",
+     "isbn": "9789570848915",
+     "price": 420,
+     "note": "連「繪本只是給小孩看的」這種假設，你都想反駁一下。",
+     "desc": "精選33本適合大人閱讀的英文繪本導讀，打破繪本只屬於孩子的既定印象，滿足你跨界探索、樂於顛覆既有框架的好奇心。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=102",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/7e3d16ac3f0b8a09eb30bf36d59ed949.jpg"
+    },
+    {
+     "title": "我有意見（十週年紀念版）",
+     "author": "吉竹伸介",
+     "isbn": "9786264063647",
+     "price": 380,
+     "note": "「為什麼？」是你最愛的問題，也是最真誠的提問。",
+     "desc": "小女孩抗議大人的雙重標準，爸爸一條條用天馬行空的理由認真回答。吉竹伸介的小格漫畫，讓愛辯論、愛挑戰規則的你笑著讀完。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=120",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/kapi_cover_opinion.jpg"
+    }
+   ],
+   "moreUrl": ""
+  },
+  "ESTJ": {
+   "label": "高效組織者",
+   "theme": "高效組織者",
+   "intro": "務實、果斷，擅長組織人力與資源達成目標的你，重視效率與秩序，期待大家都能同樣負責。這三本書，陪你看見「把事情做好」的各種樣貌。",
+   "books": [
+    {
+     "title": "進擊吧！小豬戰隊（食育繪本）",
+     "author": "赤川明",
+     "isbn": "9786264060868",
+     "price": 380,
+     "note": "帶隊出任務，你天生就是那個喊口令的人。",
+     "desc": "一群小豬組成戰隊，齊心協力完成食育任務，節奏明快、角色分工清楚，呼應你擅長組織團隊、明確分派任務的領導風格。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=103",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/55de35e1370326e007f442c844d4d21d.jpg"
+    },
+    {
+     "title": "羅寶鴻安定教養繪本2：爸爸，我不要踢足球！",
+     "author": "羅寶鴻",
+     "isbn": "9789865252274",
+     "price": 380,
+     "note": "目標要怎麼溝通，你一向很有一套。",
+     "desc": "探討孩子抗拒活動背後的情緒與需求，提供具體可行的教養對話方式，適合重視明確方法、講求執行成效的你。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=104",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/7e4f3fb609486179b312ad3f78c0b0ba.jpg"
+    },
+    {
+     "title": "兩撇喙鬚醫生—賴和",
+     "author": "黃郁欽",
+     "isbn": "9786267317419",
+     "price": 460,
+     "note": "扛起責任、帶頭做事，你早就習慣了。",
+     "desc": "描繪「台灣新文學之父」賴和行醫濟世、投身社會運動的台語繪本，呼應你重視責任、願意挺身承擔的領導者特質。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=105",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/f94e179f3a4f3c404222202d203193e0.jpg"
+    },
+    {
+     "title": "去投票吧！",
+     "author": "馬克．舒爾曼",
+     "isbn": "9789575035174",
+     "price": 320,
+     "note": "一群人怎麼一起做決定？你最想先把流程弄清楚。",
+     "desc": "從「吃冰淇淋還是蛋糕」講到一群人怎麼做決定、怎麼表達主張、怎麼接受結果。條理清楚又幽默，適合重視規則與程序、喜歡把事情安排得井井有條的你。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=118",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/kapi_cover_vote.jpg"
+    }
+   ],
+   "moreUrl": ""
+  },
+  "ESFJ": {
+   "label": "支持型貢獻者",
+   "theme": "支持型貢獻者",
+   "intro": "熱心、合群，樂於照顧他人並維持團體和諧的你，重視傳統與禮儀，擅長籌辦活動讓大家相處融洽。這三本書，獻給總是把大家的需要放在心上的你。",
+   "books": [
+    {
+     "title": "當孩子的伯樂：從英文繪本吸收教養正能量",
+     "author": "李貞慧",
+     "isbn": "9789570855388",
+     "price": 370,
+     "note": "讓身邊每個人都過得更好，是你最在意的事。",
+     "desc": "透過英文繪本解析教養正能量，陪伴大人成為孩子生命中的伯樂，貼近你樂於栽培他人、重視穩定支持關係的性格。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=106",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/60b5ce1593e7ccff9555c0bbc1e05afb.jpg"
+    },
+    {
+     "title": "咱的日子•咱的故事——台文繪本套書",
+     "author": "儲玉玲",
+     "isbn": "4711132384772",
+     "price": 920,
+     "note": "街坊鄰居的日常，你總是記得最清楚。",
+     "desc": "以台語描繪社區生活與鄰里情誼的套書，溫暖呈現日子裡的人情味，呼應你重視傳統、珍惜穩定人際網絡的特質。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=66",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/7deeba728ff83dffe1e287aa7e7c134b.jpg"
+    },
+    {
+     "title": "你記得嗎？您忘了嗎？",
+     "author": "羅金玫、許眙綸",
+     "isbn": "9789575216900",
+     "price": 350,
+     "note": "家人的點點滴滴，你從來不曾真正遺忘。",
+     "desc": "品格教育繪本，透過祖孫互動探討記憶與親情的珍貴，溫柔提醒讀者珍惜與家人相處的時光，貼近你重視家庭和諧的核心價值。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=107",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/0cb2df4d77562f65f02c75a975a3742c.jpg"
+    }
+   ],
+   "moreUrl": ""
+  },
+  "ENFJ": {
+   "label": "關懷的引導者",
+   "theme": "關懷的引導者",
+   "intro": "溫暖、善於溝通的你，能感受團體的情緒與需要，致力於促進他人成長，常扮演引導者的角色。這三本書，陪你繼續溫柔而堅定地陪伴他人。",
+   "books": [
+    {
+     "title": "不要就是不要！：兒童自我保護繪本",
+     "author": "詹妮．桑德斯",
+     "isbn": "9786267177648",
+     "price": 350,
+     "note": "教會別人保護自己，你總是走在最前面。",
+     "desc": "直接示範孩子如何表達拒絕、保護自己的兒童自我保護繪本，貼近你樂於引導他人建立自信與界線的使命感。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=108",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/92f6ed58474e081607f1a0b57dd3d1e2.jpg"
+    },
+    {
+     "title": "SEL繪本：這有什麼好怕的？（自我覺察篇）",
+     "author": "羅怡君",
+     "isbn": "9786263057012",
+     "price": 350,
+     "note": "陪別人面對害怕，你永遠願意多留一會兒。",
+     "desc": "情緒素養繪本，陪孩子辨識、理解並轉化恐懼情緒，呼應你擅長傾聽、協助他人走過內心關卡的引導者特質。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=109",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/f49f787d40eef57bbf85881affb570b1.jpg"
+    },
+    {
+     "title": "新朋友（夏洛特．佐羅托經典繪本）",
+     "author": "夏洛特・佐羅托",
+     "isbn": "9789860645187",
+     "price": 320,
+     "note": "讓一個害羞的人感覺被歡迎，是你最擅長的事。",
+     "desc": "經典繪本描寫害羞孩子如何在陪伴下慢慢敞開心房、結交新朋友，溫柔細膩，貼近你致力促進他人連結與成長的天賦。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=110",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/2b3d3e4bf6241e9edd314431e9a37aeb.jpg"
+    },
+    {
+     "title": "街上的汪先生",
+     "author": "老川",
+     "isbn": "9786269534753",
+     "price": 380,
+     "note": "你總是先看見那個沒人注意的人，然後走過去打招呼。",
+     "desc": "公園裡的汪先生把家當放在推車上，白天照顧花草，晚上四處找安心睡覺的角落。一個孩子問：什麼是家？金鼎獎繪本，送給願意靠近、也願意理解別人的你。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=113",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/d0e101ef61c9cb81b417a2296e22f9c8.jpg"
+    }
+   ],
+   "moreUrl": ""
+  },
+  "ENTJ": {
+   "label": "果斷的策略家",
+   "theme": "果斷的策略家",
+   "intro": "果斷、有領導力的你，能看見長期目標並組織資源去達成，重視效率與能力，勇於承擔困難的決定。這三本書，獻給總是把眼光放遠、全力推進的你。",
+   "books": [
+    {
+     "title": "最後的烏雲豹（台語兒童公民繪本微動畫5）",
+     "author": "莊佳穎",
+     "isbn": "9786267463246",
+     "price": 550,
+     "note": "再不行動，有些事就真的來不及了。",
+     "desc": "以台灣雲豹滅絕為題，探討棲地破壞與物種消失的急迫議題，呼應你重視長遠願景、不容拖延的行動力。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=111",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/8e1ca6510c1bdf5331fd9ab9aa807e4b.jpg"
+    },
+    {
+     "title": "神奇漢藥房：規年迵天照顧咱的健康",
+     "author": "陳芊榕",
+     "isbn": "9786267275474",
+     "price": 400,
+     "note": "健康這件事，你早就排好了一整年的計畫。",
+     "desc": "台華雙語繪本，介紹四季不同的養生之道，用系統化、有計畫的方式照顧全家健康，貼近你凡事講求策略與效率的個性。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=112",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/eebcfc80ae218b6af205db63e60929c9.jpg"
+    },
+    {
+     "title": "我會曉（台文繪本）",
+     "author": "海狗房東",
+     "isbn": "9789570874846",
+     "price": 350,
+     "note": "「我會」兩個字，對你來說從來不是客氣話。",
+     "desc": "以台語描繪孩子逐步學會各種生活技能、建立自信的過程，呼應你追求能力與成果、相信努力終能掌握局面的信念。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=67",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/2026/10/03/e741b0a3c52257276efcdae12d916f6f.jpg"
+    },
+    {
+     "title": "瑪麗愛穿什麼就穿什麼",
+     "author": "基斯．尼格利",
+     "isbn": "9789570861952",
+     "price": 350,
+     "note": "就算全世界都反對，你還是會把褲子穿出門。",
+     "desc": "在女孩只能穿裙子的年代，瑪麗堅持穿褲子，被反對也不放棄做自己。取材自真實人物，送給認定方向就勇往直前、不怕與眾不同的你。",
+     "url": "https://kapi.qdm.tw/index.php?route=product/product&product_id=123",
+     "img": "https://image-cdn-flare.qdm.cloud/q6fe62ee4b87a8/image/data/kapi_cover_mary.jpg"
+    }
+   ],
+   "moreUrl": ""
+  }
+ }
+}

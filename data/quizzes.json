@@ -1,0 +1,39 @@
+{
+ "_說明": "測驗館目錄。新增一個測驗＝把題本放進 quizzes/ 資料夾，再在這裡加一筆。status：live 上線、soon 即將推出（顯示為籌備中）、hidden 不顯示。順序就是測驗館卡片的排列順序。",
+ "quizzes": [
+  {
+   "id": "starchart",
+   "status": "live",
+   "title": "星圖遺失的群島",
+   "tagline": "登上海燕號，穿越五座島嶼，找回失落的星圖。",
+   "minutes": 6,
+   "count": 20,
+   "accent": "#A87C1F",
+   "bg": "#1E3A5F",
+   "line": "#E8C66A"
+  },
+  {
+   "id": "forest",
+   "status": "live",
+   "title": "森林深處的守護者",
+   "tagline": "和小刺蝟栗栗一起穿過霧語森林，找回月光種子，也遇見藏在你心裡的那隻動物。",
+   "minutes": 6,
+   "count": 20,
+   "accent": "#55703F",
+   "bg": "#F6F0E1",
+   "line": "#E2B65A"
+  },
+  {
+   "id": "galaxy",
+   "status": "live",
+   "series": "銀河爭霸",
+   "title": "星辰議會的最後一票",
+   "tagline": "你是微光星的特使，30 天內要走訪銀河、揭開陰謀，投下決定命運的一票。",
+   "minutes": 10,
+   "count": 36,
+   "accent": "#B9862A",
+   "bg": "#141A36",
+   "line": "#F2C46D"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "storeName": "咖必冊店",
+ "hubTitle": "本命測驗館",
+ "hubKicker": "咖必冊店",
+ "hubIntro": "每一個故事，都是一面鏡子。挑一段旅程走進去，看看故事最後照出的，是怎樣的你；再到「本命書房」領一本為你挑的繪本。",
+ "shopUrl": "https://kapi.qdm.tw",
+ "quizPageUrl": "https://kapi.qdm.tw/quiz",
+ "defaultMoreUrl": "https://kapi.qdm.tw/Kapi-%E5%A5%BD%E6%9B%B8",
+ "utmSource": "kapi-quiz",
+ "storeCta": {
+  "title": "帶著你的{card}來店裡",
+  "text": "到咖必冊店出示你的{card}，店長會從架上再為你挑一本。",
+  "address": "屏東縣屏東市海豐街 26-2 號",
+  "linkText": "看共讀沙龍活動",
+  "url": "https://kapi.qdm.tw/salon"
+ },
+ "disclaimer": "本館測驗以 MBTI 架構設計為故事式性格探索，適合自我認識與分享討論，結果不代表專業心理評估。",
+ "_說明": "storeCta 文字裡的 {card} 會自動換成該故事的卡片名稱（星辰卡／動物卡／星球卡）。"
+}
